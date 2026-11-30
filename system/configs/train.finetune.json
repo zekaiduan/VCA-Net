@@ -1,0 +1,6 @@
+{
+  "train": {"epochs": 10, "batch_size": 8, "learning_rate": 0.00003, "weight_decay": 0.0001,
+            "prototype_steps": 0, "seed": 42, "temporal_protocol": true},
+  "loss": {"verification": 1.0, "semantic_verification": true, "prototype": 0.1,
+           "content": 1.0, "constraint": 1.0, "temperature": 0.1}
+}

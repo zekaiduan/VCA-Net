@@ -1,0 +1,21 @@
+{
+  "model": {
+    "constraint_head": "learned",
+    "content_pooling": "attention",
+    "content_agent_features": true
+  },
+  "train": {
+    "epochs": 20,
+    "batch_size": 8,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "prototype_steps": 20,
+    "seed": 42,
+    "temporal_protocol": true
+  },
+  "loss": {
+    "negative_weight": 1.4,
+    "hard_negative_multiplier": 1.75,
+    "hard_negative_fraction": 0.2
+  }
+}

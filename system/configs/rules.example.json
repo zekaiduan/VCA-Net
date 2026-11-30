@@ -1,0 +1,22 @@
+[
+  {
+    "constraint_id": "REPLACE_page_limit_constraint_id",
+    "metric": "body_pages",
+    "operator": "<=",
+    "expected": 9,
+    "applicability": "applicable"
+  },
+  {
+    "constraint_id": "REPLACE_required_sections_constraint_id",
+    "metric": "sections",
+    "operator": "contains_all",
+    "expected": ["Abstract", "Introduction", "Method", "Experiments", "Conclusion"]
+  },
+  {
+    "constraint_id": "REPLACE_font_size_constraint_id",
+    "metric": "observed_body_font_sizes_pt",
+    "operator": "all>=",
+    "expected": 10,
+    "tolerance": 0.1
+  }
+]

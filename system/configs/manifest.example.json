@@ -1,0 +1,52 @@
+[
+  {
+    "paper_id": "REPLACE_train_accept",
+    "family_id": "REPLACE_original_train_accept",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "manuscript_path": "../data/REPLACE_train_accept.pdf",
+    "cfp_path": "../data/REPLACE_iclr2023_cfp.txt"
+  },
+  {
+    "paper_id": "REPLACE_train_reject",
+    "family_id": "REPLACE_original_train_reject",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "manuscript_path": "../data/REPLACE_train_reject.pdf",
+    "cfp_path": "../data/REPLACE_iclr2024_cfp.txt"
+  },
+  {
+    "paper_id": "REPLACE_validation_accept",
+    "family_id": "REPLACE_original_validation_accept",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "manuscript_path": "../data/REPLACE_validation_accept.pdf",
+    "cfp_path": "../data/REPLACE_iclr2024_cfp.txt"
+  },
+  {
+    "paper_id": "REPLACE_validation_reject",
+    "family_id": "REPLACE_original_validation_reject",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "manuscript_path": "../data/REPLACE_validation_reject.pdf",
+    "cfp_path": "../data/REPLACE_iclr2024_cfp.txt"
+  },
+  {
+    "paper_id": "REPLACE_test",
+    "family_id": "REPLACE_original_test",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "manuscript_path": "../data/REPLACE_test.pdf",
+    "cfp_path": "../data/REPLACE_iclr2025_cfp.txt"
+  }
+]

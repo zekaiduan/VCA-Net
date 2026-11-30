@@ -1,0 +1,20 @@
+{
+  "variants": [
+    "gated",
+    "normalized",
+    "residual"
+  ],
+  "seed": 42,
+  "epochs": 30,
+  "batch_size": 8,
+  "learning_rate": 3e-05,
+  "weight_decay": 0.0001,
+  "patience": 5,
+  "min_delta": 0.0001,
+  "negative_weight": 1.4,
+  "hard_negative_multiplier": 1.75,
+  "hard_negative_fraction": 0.2,
+  "precision_target": 0.7,
+  "min_validation_accept": 15,
+  "bootstrap_repetitions": 2000
+}

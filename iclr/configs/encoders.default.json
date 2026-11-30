@@ -1,0 +1,10 @@
+{
+  "text_model": "allenai/scibert_scivocab_uncased",
+  "image_model": "google/vit-base-patch16-224-in21k",
+  "table_model": "google/tapas-base",
+  "text_revision": null,
+  "image_revision": null,
+  "table_revision": null,
+  "device": "cpu",
+  "local_files_only": false
+}

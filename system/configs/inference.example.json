@@ -1,0 +1,11 @@
+[
+  {
+    "paper_id": "REPLACE_paper",
+    "family_id": "REPLACE_original_paper",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "inference",
+    "manuscript_path": "../data/REPLACE_paper.pdf",
+    "cfp_path": "../data/REPLACE_iclr2025_cfp.txt"
+  }
+]

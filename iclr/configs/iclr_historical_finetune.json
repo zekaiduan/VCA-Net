@@ -1,0 +1,25 @@
+{
+  "model": {
+    "constraint_head": "learned",
+    "content_pooling": "attention",
+    "content_agent_features": true
+  },
+  "train": {
+    "epochs": 10,
+    "batch_size": 8,
+    "learning_rate": 3e-05,
+    "weight_decay": 0.0001,
+    "prototype_steps": 0,
+    "seed": 42,
+    "temporal_protocol": true,
+    "freeze_representation_epochs": 2,
+    "representation_lr_multiplier": 0.2,
+    "early_stopping_patience": 3,
+    "early_stopping_min_delta": 0.0001
+  },
+  "loss": {
+    "negative_weight": 1.4,
+    "hard_negative_multiplier": 1.75,
+    "hard_negative_fraction": 0.2
+  }
+}
