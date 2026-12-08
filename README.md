@@ -241,7 +241,3 @@ Save input hashes, family-level splits, preprocessing versions, encoder and Agen
 ## Acknowledgement
 
 The implementation uses [SciBERT](https://github.com/allenai/scibert), [ViT](https://github.com/google-research/vision_transformer), [TAPAS](https://github.com/google-research/tapas), and [Hugging Face Transformers](https://github.com/huggingface/transformers). The Agent backend is accessed through an OpenAI-compatible API.
-
-## Citation and licensing
-
-Citation details will be added when the author-confirmed publication record is available. The repository owner will specify code and data licensing terms separately.
