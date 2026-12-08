@@ -31,14 +31,13 @@ The following ICLR artifacts are included in this repository.
 |---|---|---|
 | Final calibrated model | `reference/residual.pt` | Acceptance prediction with residual fusion |
 | Parent model | `reference/parent_final.pt` | Model before residual fusion refitting |
-| Frozen manuscript representations | `reference/train.representations.pt`, `reference/validation.representations.pt`, `reference/test.representations.pt` | Fusion refitting and archived result replay |
 | Historical split manifests | `reference/basic.cohort.json`, `reference/finetune.cohort.json`, `reference/test.cohort.json` | Manuscript identities, splits, and labels |
 | Experiment configuration and selection | `reference/protocol.json`, `reference/frozen_selection.json` | Training settings, validation selection, and thresholds |
 | Archived metrics and predictions | `reference/summary.json`, `reference/residual.test.predictions.json`, `reference/residual.validation.predictions.json` | Aggregate results and per-manuscript predictions |
 | Topic diagnostics | `reference/topic/` | Accepted-paper reference vectors and topic configuration |
 | ICLR 2023-2025 CFP and rules | `venue_assets/cfp/`, `venue_assets/constraints/`, `venue_assets/rules/` | Year-specific requirements and executable checks |
 
-The final model uses a validation-calibrated fusion threshold of `0.6776889562606812`. Frozen representations cover 181 training, 94 validation, and 292 test manuscripts. These representations support fusion refitting and result replay. Classification results cover 299 ICLR 2025 test manuscripts, including 7 desk rejections; ranking results cover the 292 manuscripts with neural scores. Split manifests identify the historical cohorts and do not indicate that every listed manuscript has a frozen representation.
+The final model uses a validation-calibrated fusion threshold of `0.6776889562606812`. Classification results cover 299 ICLR 2025 test manuscripts, including 7 desk rejections; ranking results cover the 292 manuscripts with neural scores.
 
 ## Repository structure
 
@@ -52,7 +51,7 @@ The final model uses a validation-calibrated fusion threshold of `0.677688956260
 | `*/train/`, `*/evaluation/` | Training, checkpoints, calibration, and metrics |
 | `*/configs/` | Training recipes, encoder settings, and input examples |
 | `figures/pipeline_method.png` | Architecture overview |
-| `reference/` | ICLR checkpoints, frozen representations, manifests, and archived results |
+| `reference/` | ICLR checkpoints, manifests, and archived results |
 | `venue_assets/` | ICLR CFP text, parsed constraints, and rule bindings |
 | `bind_features.py` | Relocation of separately distributed feature manifests |
 
@@ -221,7 +220,7 @@ Use the included reference files and run from the repository root:
 python iclr/iclr_main.py replay --reference reference --out runs/iclr_replay
 ```
 
-This workflow recomputes decisions from archived representations and checkpoints. Acceptance is the positive class. Classification metrics include desk rejections. Ranking metrics use continuous neural scores for manuscripts that reach neural prediction. PR-curve area and average precision are recorded separately. The historical cohort contains 299 classified manuscripts and 292 manuscripts with neural scores.
+This workflow recomputes decisions using the archived experiment files and checkpoints. Acceptance is the positive class. Classification metrics include desk rejections. Ranking metrics use continuous neural scores for manuscripts that reach neural prediction. PR-curve area and average precision are recorded separately. The historical cohort contains 299 classified manuscripts and 292 manuscripts with neural scores.
 
 ## Troubleshooting
 
