@@ -1,4 +1,4 @@
-# VCA-Net: Agent-Driven Assessment of Academic Manuscripts with Venue-Specific Constraints
+# VCA-Net: Venue-Specific Assessment of Manuscripts with LLM Agent’s Cooperation
 
 Official implementation of **VCA-Net** for ICLR manuscript assessment. This repository provides source code, training configurations, and evaluation entry points.
 
