@@ -1,0 +1,61 @@
+[
+  {
+    "constraint_id": "c1",
+    "type": "Topic",
+    "description": "Papers should cover a broad range of subject areas including feature learning, metric learning, compositional modeling, structured prediction, reinforcement learning, uncertainty quantification, large-scale learning, non-convex optimization, and applications in various fields.",
+    "source_section": "Submission date: 11:59pm, Sept 28",
+    "checkability": "semantic",
+    "frequency": 2,
+    "vote_ratio": 0.667,
+    "expected_value": "N/A",
+    "requirement_level": "mandatory",
+    "conditions": "N/A",
+    "exceptions": "N/A",
+    "source": [
+      {
+        "kind": "quote",
+        "paragraph_id": "p00014",
+        "section": "Submission date: 11:59pm, Sept 28",
+        "paragraph": 14,
+        "page": "N/A",
+        "quote": "We consider a broad range of subject areas including feature learning, metric learning, compositional modeling, structured prediction, reinforcement learning, uncertainty quantification and issues regarding large-scale learning and non-convex optimization, as well as applications in vision, audio, speech, language, music, robotics, games, healthcare, biology, sustainability, economics, ethical considerations in ML, and others.",
+        "identifier": "N/A",
+        "metadata_key": "N/A",
+        "checked_paragraph_ids": null,
+        "verified": true
+      }
+    ]
+  },
+  {
+    "constraint_id": "c2",
+    "type": "Format",
+    "description": "The main text of the submission must not exceed 9 pages.",
+    "source_section": "Paper length",
+    "checkability": "machine-checkable",
+    "frequency": 3,
+    "vote_ratio": 1.0,
+    "expected_value": {
+      "operator": "<=",
+      "value": 9,
+      "unit": "pages",
+      "scope": "body"
+    },
+    "requirement_level": "mandatory",
+    "conditions": "N/A",
+    "exceptions": "N/A",
+    "source": [
+      {
+        "kind": "quote",
+        "paragraph_id": "p00045",
+        "section": "Paper length",
+        "paragraph": 45,
+        "page": "N/A",
+        "quote": "There will be a strict upper limit of 9 pages for the main text of the submission, with unlimited additional pages for citations.",
+        "identifier": "N/A",
+        "metadata_key": "N/A",
+        "checked_paragraph_ids": null,
+        "verified": true
+      }
+    ]
+  }
+]

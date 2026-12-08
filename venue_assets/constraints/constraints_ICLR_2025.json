@@ -1,0 +1,306 @@
+[
+  {
+    "constraint_id": "c1",
+    "type": "Topic",
+    "description": "Papers must cover a broad range of subject areas including feature learning, metric learning, compositional modeling, structured prediction, reinforcement learning, uncertainty quantification, and issues regarding large-scale learning and non-convex optimization, as well as applications in various fields.",
+    "source_section": "Author Last Day to Reply: Nov 27",
+    "checkability": "semantic",
+    "frequency": 2,
+    "vote_ratio": 0.667,
+    "expected_value": "N/A",
+    "requirement_level": "mandatory",
+    "conditions": "N/A",
+    "exceptions": "N/A",
+    "source": [
+      {
+        "kind": "quote",
+        "paragraph_id": "p00014",
+        "section": "Author Last Day to Reply: Nov 27",
+        "paragraph": 14,
+        "page": "N/A",
+        "quote": "We consider a broad range of subject areas including feature learning, metric learning, compositional modeling, structured prediction, reinforcement learning, uncertainty quantification and issues regarding large-scale learning and non-convex optimization, as well as applications in vision, audio, speech, language, music, robotics, games, healthcare, biology, sustainability, economics, ethical considerations in ML, and others.",
+        "identifier": "N/A",
+        "metadata_key": "N/A",
+        "checked_paragraph_ids": null,
+        "verified": true
+      }
+    ]
+  },
+  {
+    "constraint_id": "c2",
+    "type": "Format",
+    "description": "The list of references does not count towards the page limit.",
+    "source_section": "Paper length",
+    "checkability": "machine-checkable",
+    "frequency": 3,
+    "vote_ratio": 1.0,
+    "expected_value": "N/A",
+    "requirement_level": "mandatory",
+    "conditions": "N/A",
+    "exceptions": "N/A",
+    "source": [
+      {
+        "kind": "quote",
+        "paragraph_id": "p00047",
+        "section": "Paper length",
+        "paragraph": 47,
+        "page": "N/A",
+        "quote": "The list of references does not count towards the page limit, and unlimited additional pages are allowed for the bibliography/references.",
+        "identifier": "N/A",
+        "metadata_key": "N/A",
+        "checked_paragraph_ids": null,
+        "verified": true
+      }
+    ]
+  },
+  {
+    "constraint_id": "c3",
+    "type": "Format",
+    "description": "Appendices may use as many pages as authors wish, but reviewers are not required to read them.",
+    "source_section": "Paper length",
+    "checkability": "semantic",
+    "frequency": 2,
+    "vote_ratio": 0.667,
+    "expected_value": "N/A",
+    "requirement_level": "optional",
+    "conditions": "N/A",
+    "exceptions": "N/A",
+    "source": [
+      {
+        "kind": "quote",
+        "paragraph_id": "p00048",
+        "section": "Paper length",
+        "paragraph": 48,
+        "page": "N/A",
+        "quote": "Authors may use as many pages of appendices (after the bibliography) as they wish, but reviewers are not required to read the appendix.",
+        "identifier": "N/A",
+        "metadata_key": "N/A",
+        "checked_paragraph_ids": null,
+        "verified": true
+      }
+    ]
+  },
+  {
+    "constraint_id": "c4",
+    "type": "Quality",
+    "description": "All authors will be notified to register as reviewers after the abstract deadline.",
+    "source_section": "Paper length",
+    "checkability": "semantic",
+    "frequency": 2,
+    "vote_ratio": 0.667,
+    "expected_value": "N/A",
+    "requirement_level": "mandatory",
+    "conditions": "If none of the authors are registered as a reviewer, it will result in desk rejection for the paper.",
+    "exceptions": "The program chairs may grant exceptions on a case-by-case basis.",
+    "source": [
+      {
+        "kind": "quote",
+        "paragraph_id": "p00064",
+        "section": "Paper length",
+        "paragraph": 64,
+        "page": "N/A",
+        "quote": "All authors will be notified to register as reviewers after the abstract deadline. If none of the authors are registered as a reviewer, it will result in desk rejection for the paper. The program chairs may grant exceptions on a case-by-case basis.",
+        "identifier": "N/A",
+        "metadata_key": "N/A",
+        "checked_paragraph_ids": null,
+        "verified": true
+      }
+    ]
+  },
+  {
+    "constraint_id": "c5",
+    "type": "Quality",
+    "description": "All authors of submitted papers are required to read the Code of Ethics, adhere to it, and explicitly acknowledge this during the submission process.",
+    "source_section": "Paper length",
+    "checkability": "semantic",
+    "frequency": 3,
+    "vote_ratio": 1.0,
+    "expected_value": "N/A",
+    "requirement_level": "mandatory",
+    "conditions": "N/A",
+    "exceptions": "N/A",
+    "source": [
+      {
+        "kind": "quote",
+        "paragraph_id": "p00068",
+        "section": "Paper length",
+        "paragraph": 68,
+        "page": "N/A",
+        "quote": "All authors of submitted papers are required to read the Code of Ethics, adhere to it, and explicitly acknowledge this during the submission process.",
+        "identifier": "N/A",
+        "metadata_key": "N/A",
+        "checked_paragraph_ids": null,
+        "verified": true
+      }
+    ]
+  },
+  {
+    "constraint_id": "c6",
+    "type": "Quality",
+    "description": "Authors and reviewers should understand that they take full responsibility for the contents written under their name, including content generated by LLMs that could be construed as plagiarism or scientific misconduct (e.g., fabrication of facts).",
+    "source_section": "Paper length",
+    "checkability": "semantic",
+    "frequency": 2,
+    "vote_ratio": 0.667,
+    "expected_value": "N/A",
+    "requirement_level": "mandatory",
+    "conditions": "N/A",
+    "exceptions": "N/A",
+    "source": [
+      {
+        "kind": "quote",
+        "paragraph_id": "p00073",
+        "section": "Paper length",
+        "paragraph": 73,
+        "page": "N/A",
+        "quote": "Authors and reviewers should understand that they take full responsibility for the contents written under their name, including content generated by LLMs that could be construed as plagiarism or scientific misconduct (e.g., fabrication of facts).",
+        "identifier": "N/A",
+        "metadata_key": "N/A",
+        "checked_paragraph_ids": null,
+        "verified": true
+      }
+    ]
+  },
+  {
+    "constraint_id": "c7",
+    "type": "Quality",
+    "description": "LLMs are not eligible for authorship.",
+    "source_section": "Paper length",
+    "checkability": "semantic",
+    "frequency": 2,
+    "vote_ratio": 0.667,
+    "expected_value": "N/A",
+    "requirement_level": "mandatory",
+    "conditions": "N/A",
+    "exceptions": "N/A",
+    "source": [
+      {
+        "kind": "quote",
+        "paragraph_id": "p00073",
+        "section": "Paper length",
+        "paragraph": 73,
+        "page": "N/A",
+        "quote": "LLMs are not eligible for authorship.",
+        "identifier": "N/A",
+        "metadata_key": "N/A",
+        "checked_paragraph_ids": null,
+        "verified": true
+      }
+    ]
+  },
+  {
+    "constraint_id": "c8",
+    "type": "Quality",
+    "description": "The use of LLMs is allowed as a general-purpose assist tool.",
+    "source_section": "Paper length",
+    "checkability": "semantic",
+    "frequency": 2,
+    "vote_ratio": 0.667,
+    "expected_value": "N/A",
+    "requirement_level": "optional",
+    "conditions": "N/A",
+    "exceptions": "N/A",
+    "source": [
+      {
+        "kind": "quote",
+        "paragraph_id": "p00073",
+        "section": "Paper length",
+        "paragraph": 73,
+        "page": "N/A",
+        "quote": "The use of LLMs is allowed as a general-purpose assist tool.",
+        "identifier": "N/A",
+        "metadata_key": "N/A",
+        "checked_paragraph_ids": null,
+        "verified": true
+      }
+    ]
+  },
+  {
+    "constraint_id": "c9",
+    "type": "Format",
+    "description": "The main text must be at least 6 pages.",
+    "source_section": "Paper length",
+    "checkability": "machine-checkable",
+    "frequency": 3,
+    "vote_ratio": 1.0,
+    "expected_value": {
+      "operator": ">=",
+      "value": 6,
+      "unit": "pages",
+      "scope": "body"
+    },
+    "requirement_level": "mandatory",
+    "conditions": "N/A",
+    "exceptions": "N/A",
+    "source": [
+      {
+        "kind": "quote",
+        "paragraph_id": "p00045",
+        "section": "Paper length",
+        "paragraph": 45,
+        "page": "N/A",
+        "quote": "the main text must be between 6 and 10 pages (inclusive)",
+        "identifier": "N/A",
+        "metadata_key": "N/A",
+        "checked_paragraph_ids": null,
+        "verified": true
+      },
+      {
+        "kind": "quote",
+        "paragraph_id": "p00045",
+        "section": "Paper length",
+        "paragraph": 45,
+        "page": "N/A",
+        "quote": "New this year, the main text must be between 6 and 10 pages (inclusive)",
+        "identifier": "N/A",
+        "metadata_key": "N/A",
+        "checked_paragraph_ids": null,
+        "verified": true
+      }
+    ]
+  },
+  {
+    "constraint_id": "c10",
+    "type": "Format",
+    "description": "The main text must be no more than 10 pages.",
+    "source_section": "Paper length",
+    "checkability": "machine-checkable",
+    "frequency": 3,
+    "vote_ratio": 1.0,
+    "expected_value": {
+      "operator": "<=",
+      "value": 10,
+      "unit": "pages",
+      "scope": "body"
+    },
+    "requirement_level": "mandatory",
+    "conditions": "N/A",
+    "exceptions": "N/A",
+    "source": [
+      {
+        "kind": "quote",
+        "paragraph_id": "p00045",
+        "section": "Paper length",
+        "paragraph": 45,
+        "page": "N/A",
+        "quote": "the main text must be between 6 and 10 pages (inclusive)",
+        "identifier": "N/A",
+        "metadata_key": "N/A",
+        "checked_paragraph_ids": null,
+        "verified": true
+      },
+      {
+        "kind": "quote",
+        "paragraph_id": "p00045",
+        "section": "Paper length",
+        "paragraph": 45,
+        "page": "N/A",
+        "quote": "New this year, the main text must be between 6 and 10 pages (inclusive)",
+        "identifier": "N/A",
+        "metadata_key": "N/A",
+        "checked_paragraph_ids": null,
+        "verified": true
+      }
+    ]
+  }
+]

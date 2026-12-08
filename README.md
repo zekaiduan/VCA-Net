@@ -22,6 +22,8 @@ Training uses a larger collection of cached multimodal features for basic traini
 | `*/train/`, `*/evaluation/` | Training, checkpoints, calibration, and metrics |
 | `*/configs/` | Training recipes, encoder settings, and example input schemas |
 | `bind_features.py` | Relocation of separately distributed feature manifests |
+| `reference/` | ICLR checkpoints, frozen representations, split manifests, and archived results |
+| `venue_assets/` | ICLR 2023-2025 CFP text, parsed constraints, and executable rule bindings |
 
 Use `iclr/` for the archived main experiment and `system/` for the accompanying assessment tools. Match model configurations and preprocessing provenance to the selected checkpoint.
 
@@ -57,7 +59,7 @@ Use the actual served model ID. Supply the service key through the environment w
 
 Provide manuscript PDFs, the applicable CFP text, and labeled manifests. `iclr/configs/manifest.example.json` illustrates manuscript IDs, family IDs, venue, year, split, label, and source paths. Replace its placeholders with actual inputs. Keep manuscript families isolated across splits.
 
-This source release contains Python files, configuration templates, dependency lists, and this README. PDFs, CFP records, feature caches, checkpoints, and experiment outputs are supplied separately. Entry points that default to `reference/` or `venue_assets/` require those external artifacts.
+This release includes source code, configuration templates, ICLR checkpoints and frozen result-replay representations in `reference/`, and yearly CFP assets in `venue_assets/`. The selected final checkpoint is `reference/residual.pt`, with fusion threshold `0.6776889562606812`; `parent_final.pt` is the earlier parent model. The replay representations cover 181 training, 94 validation, and 292 test manuscripts. Raw PDFs, full per-manuscript feature caches, pretrained multimodal encoders, and Qwen weights are not included.
 
 ## Training workflow
 
@@ -95,16 +97,16 @@ The inference manifest uses `split=inference` and explicit manuscript and CFP pa
 python -m cli infer --manifest /data/iclr/inference.json --checkpoint /data/iclr/models/calibrated.pt --out-dir /data/iclr/reports --device cuda
 ```
 
-The convenience entry point `python system/assess_iclr.py --help`, run from the repository root, also supports yearly ICLR assets and optional topic diagnostics. Provide its external assets and checkpoint before execution.
+The convenience entry point `python system/assess_iclr.py --help`, run from the repository root, uses the included yearly ICLR assets and defaults to `reference/residual.pt`. It also supports optional topic diagnostics using the included reference bank; provide the matching topic encoder separately. Multimodal encoders and the deployed Qwen service are required for PDF assessment.
 
 JSON results retain scores, gate decisions, and evidence locations. Markdown reports provide readable summaries, with Agent-assisted text generated through the configured service. Unknown checks require review. Attention locations guide inspection and do not establish a causal explanation for rejection.
 
 ## Archived result replay
 
-After obtaining the ICLR reference artifacts, run from the repository root
+Using the included ICLR reference artifacts, run from the repository root
 
 ```bash
-python iclr/iclr_main.py replay --reference /data/iclr/reference --out /data/iclr/runs/replay
+python iclr/iclr_main.py replay --reference reference --out runs/iclr_replay
 ```
 
 Acceptance is the positive class. Classification metrics cover final decisions, including desk rejections. AUC metrics use continuous neural scores for manuscripts with neural predictions. PR-curve area and average precision are recorded separately.

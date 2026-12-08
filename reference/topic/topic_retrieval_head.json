@@ -1,0 +1,9 @@
+{
+  "schema": "accepted-abstract-retrieval-v1",
+  "selected_size": 30,
+  "cutoff": 0.7423675060272217,
+  "encoder_files_sha256": "4eca180f74605945bed6177821f8a409c95fff9907d1c41e31a4bb6d56fde701",
+  "bank_sha256": "dce31009828e71c3a05634bda567ca339899b298ac0b72f3133b2a0983016003",
+  "baseline_sha256": "b896c978d68e1b5b54849f3f3497c42b649e50c9449ad53ad7a9dc6797092f20",
+  "veto_eligible": false
+}

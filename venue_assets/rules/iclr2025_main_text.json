@@ -1,0 +1,14 @@
+[
+  {
+    "constraint_id": "c9",
+    "metric": "main_text_pages",
+    "operator": ">=",
+    "expected": 6
+  },
+  {
+    "constraint_id": "c10",
+    "metric": "main_text_pages",
+    "operator": "<=",
+    "expected": 10
+  }
+]

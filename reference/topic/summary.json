@@ -1,0 +1,69 @@
+{
+  "selected_size": 30,
+  "veto_eligible": false,
+  "cutoff": 0.7423675060272217,
+  "validation": {
+    "30": {
+      "cutoff": 0.7423675060272217,
+      "n": 40,
+      "scope_roc_auc": 1.0,
+      "out_of_scope_detected": 20,
+      "out_of_scope_count": 20,
+      "in_scope_false_vetoes": 0,
+      "in_scope_count": 20
+    },
+    "300": {
+      "cutoff": 0.775908887386322,
+      "n": 40,
+      "scope_roc_auc": 1.0,
+      "out_of_scope_detected": 20,
+      "out_of_scope_count": 20,
+      "in_scope_false_vetoes": 0,
+      "in_scope_count": 20
+    },
+    "1000": {
+      "cutoff": 0.7963787317276001,
+      "n": 40,
+      "scope_roc_auc": 1.0,
+      "out_of_scope_detected": 20,
+      "out_of_scope_count": 20,
+      "in_scope_false_vetoes": 0,
+      "in_scope_count": 20
+    }
+  },
+  "test": {
+    "30": {
+      "n": 39,
+      "scope_roc_auc": 1.0,
+      "out_of_scope_detected": 18,
+      "out_of_scope_count": 19,
+      "in_scope_false_vetoes": 0,
+      "in_scope_count": 20
+    },
+    "300": {
+      "n": 39,
+      "scope_roc_auc": 1.0,
+      "out_of_scope_detected": 19,
+      "out_of_scope_count": 19,
+      "in_scope_false_vetoes": 0,
+      "in_scope_count": 20
+    },
+    "1000": {
+      "n": 39,
+      "scope_roc_auc": 1.0,
+      "out_of_scope_detected": 18,
+      "out_of_scope_count": 19,
+      "in_scope_false_vetoes": 0,
+      "in_scope_count": 20
+    }
+  },
+  "regression": {
+    "baseline_accepts": 115,
+    "scored": 115,
+    "coverage": 1.0,
+    "would_veto": 3,
+    "would_veto_historical_accepts": 0,
+    "shadow_decision_changes": 0
+  },
+  "topic_rejection_activated": false
+}

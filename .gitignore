@@ -24,3 +24,8 @@ artifacts/
 *.tar.gz
 *.7z
 *.7z.*
+
+!/reference/
+!/reference/**
+!/venue_assets/
+!/venue_assets/**

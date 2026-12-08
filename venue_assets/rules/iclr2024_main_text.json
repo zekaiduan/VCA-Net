@@ -1,0 +1,8 @@
+[
+  {
+    "constraint_id": "c2",
+    "metric": "main_text_pages",
+    "operator": "<=",
+    "expected": 9
+  }
+]

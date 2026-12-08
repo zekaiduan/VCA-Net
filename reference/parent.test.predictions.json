@@ -1,0 +1,2992 @@
+[
+  {
+    "paper_id": "06B23UkNid",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9396730661392212,
+    "y_cont": 0.9910701513290405,
+    "y_cons": 0.9806283712387085
+  },
+  {
+    "paper_id": "0Ra0E43kK0",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.060870010405778885,
+    "y_cont": 0.06719610095024109,
+    "y_cons": 0.011581636033952236
+  },
+  {
+    "paper_id": "0e26yMOCbd",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.34370794892311096,
+    "y_cont": 0.8324364423751831,
+    "y_cons": 0.40131157636642456
+  },
+  {
+    "paper_id": "0sJ8TqOLGS",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.009659016504883766,
+    "y_cont": 0.1939736306667328,
+    "y_cons": 2.8379930881783366e-05
+  },
+  {
+    "paper_id": "0sary0UZn5",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.26706141233444214,
+    "y_cont": 0.509316623210907,
+    "y_cons": 0.4664127230644226
+  },
+  {
+    "paper_id": "10vaHIOdEe",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.12258012592792511,
+    "y_cont": 0.062326814979314804,
+    "y_cons": 0.037936292588710785
+  },
+  {
+    "paper_id": "1DEHVMDBaO",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.06745777279138565,
+    "y_cont": 0.11876209825277328,
+    "y_cons": 0.006837522145360708
+  },
+  {
+    "paper_id": "1DVgysiIt7",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9840025305747986,
+    "y_cont": 0.9805769324302673,
+    "y_cons": 0.9937818646430969
+  },
+  {
+    "paper_id": "1S8ndwxMts",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.039999596774578094,
+    "y_cont": 0.026442745700478554,
+    "y_cons": 0.007520351093262434
+  },
+  {
+    "paper_id": "1YlfHUVq7q",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.18674898147583008,
+    "y_cont": 0.739074170589447,
+    "y_cons": 0.13005489110946655
+  },
+  {
+    "paper_id": "2P4p4RxUxT",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9587671756744385,
+    "y_cont": 0.1787061095237732,
+    "y_cons": 0.9963913559913635
+  },
+  {
+    "paper_id": "2bIQBDSfRk",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.28840434551239014,
+    "y_cont": 0.9334709644317627,
+    "y_cons": 0.2697882056236267
+  },
+  {
+    "paper_id": "2l301qUdor",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.005371953826397657,
+    "y_cont": 0.03433898836374283,
+    "y_cons": 7.2162520154961385e-06
+  },
+  {
+    "paper_id": "31ssWC2gL8",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.8935638666152954,
+    "y_cont": 0.8360478281974792,
+    "y_cons": 0.9494580626487732
+  },
+  {
+    "paper_id": "38No4B8sx6",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9828563332557678,
+    "y_cont": 0.9665242433547974,
+    "y_cons": 0.998332679271698
+  },
+  {
+    "paper_id": "3rSeDrPj4B",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.12518085539340973,
+    "y_cont": 0.29979705810546875,
+    "y_cons": 0.05744209885597229
+  },
+  {
+    "paper_id": "49jkevjF6x",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.07698433101177216,
+    "y_cont": 0.3264749050140381,
+    "y_cons": 0.048787955194711685
+  },
+  {
+    "paper_id": "4LiegvCeQD",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.0157537292689085,
+    "y_cont": 0.032374702394008636,
+    "y_cons": 0.003062262199819088
+  },
+  {
+    "paper_id": "5J9B7Sb8rO",
+    "label": 1,
+    "desk_rejected": true,
+    "neural_score_available": false,
+    "prediction": 0,
+    "score": null,
+    "y_cont": null,
+    "y_cons": null
+  },
+  {
+    "paper_id": "5dcnU4gihd",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.22161635756492615,
+    "y_cont": 0.3487849831581116,
+    "y_cons": 0.3456617593765259
+  },
+  {
+    "paper_id": "5sdUTpDlbX",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.09081033617258072,
+    "y_cont": 0.04601631686091423,
+    "y_cons": 0.03907899931073189
+  },
+  {
+    "paper_id": "6Vx28LSR7f",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9505411982536316,
+    "y_cont": 0.9437686204910278,
+    "y_cons": 0.9951653480529785
+  },
+  {
+    "paper_id": "6cQ6cBqzV3",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9751040935516357,
+    "y_cont": 0.9814397692680359,
+    "y_cons": 0.9951211810112
+  },
+  {
+    "paper_id": "6xqPekRv7f",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.03392578661441803,
+    "y_cont": 0.10692823678255081,
+    "y_cons": 0.0008412186289206147
+  },
+  {
+    "paper_id": "72OSO38a2z",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9751520752906799,
+    "y_cont": 0.8538714051246643,
+    "y_cons": 0.9961771965026855
+  },
+  {
+    "paper_id": "7L2bpe7lfm",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.017907118424773216,
+    "y_cont": 0.04114333912730217,
+    "y_cons": 0.01394637580960989
+  },
+  {
+    "paper_id": "7PQnFTbizU",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9831640124320984,
+    "y_cont": 0.1930486559867859,
+    "y_cons": 0.9989822506904602
+  },
+  {
+    "paper_id": "7XrVS0K8yr",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.006840456742793322,
+    "y_cont": 0.0036332476884126663,
+    "y_cons": 7.178651230788091e-06
+  },
+  {
+    "paper_id": "7k4HVhUS9k",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9957128763198853,
+    "y_cont": 0.947624146938324,
+    "y_cons": 0.9994854927062988
+  },
+  {
+    "paper_id": "7p8CcxP1Xc",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9977992177009583,
+    "y_cont": 0.9949605464935303,
+    "y_cons": 0.9998735189437866
+  },
+  {
+    "paper_id": "7qMrDf9zFU",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.12031115591526031,
+    "y_cont": 0.6047024130821228,
+    "y_cons": 0.05601968988776207
+  },
+  {
+    "paper_id": "7ut8T9iJ7P",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.018353868275880814,
+    "y_cont": 0.04536936804652214,
+    "y_cons": 0.011459539644420147
+  },
+  {
+    "paper_id": "7wuJMvK639",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9999986886978149,
+    "y_cont": 0.9982335567474365,
+    "y_cons": 0.9999998807907104
+  },
+  {
+    "paper_id": "84pDoCD4lH",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9999997615814209,
+    "y_cont": 0.9854352474212646,
+    "y_cons": 1.0
+  },
+  {
+    "paper_id": "8K36RkrI7N",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.4295109808444977,
+    "y_cont": 0.7677678465843201,
+    "y_cons": 0.7829136252403259
+  },
+  {
+    "paper_id": "8muemqlnG3",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9999672174453735,
+    "y_cont": 0.9707973003387451,
+    "y_cons": 0.9999982118606567
+  },
+  {
+    "paper_id": "8oCrlOaYcc",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.11355601251125336,
+    "y_cont": 0.4756321907043457,
+    "y_cons": 0.14976368844509125
+  },
+  {
+    "paper_id": "8sCjS69c81",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.6267935633659363,
+    "y_cont": 0.6470068693161011,
+    "y_cons": 0.9323131442070007
+  },
+  {
+    "paper_id": "8w8d8j2FCy",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.2818761467933655,
+    "y_cont": 0.891298770904541,
+    "y_cons": 0.6927871704101562
+  },
+  {
+    "paper_id": "8yEoTBceap",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9479807615280151,
+    "y_cont": 0.9655745029449463,
+    "y_cons": 0.9878798127174377
+  },
+  {
+    "paper_id": "90Db4RUBc7",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.03452538326382637,
+    "y_cont": 0.42842867970466614,
+    "y_cons": 0.00752480560913682
+  },
+  {
+    "paper_id": "98ASXp6oPg",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.5346910953521729,
+    "y_cont": 0.9060252904891968,
+    "y_cons": 0.8240821957588196
+  },
+  {
+    "paper_id": "9HK2rHNAhd",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9999936819076538,
+    "y_cont": 0.9911244511604309,
+    "y_cons": 0.9999998807907104
+  },
+  {
+    "paper_id": "9I6UOIfbwf",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.14711908996105194,
+    "y_cont": 0.5213496685028076,
+    "y_cons": 0.17479142546653748
+  },
+  {
+    "paper_id": "9JtG4nN7ql",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9995750784873962,
+    "y_cont": 0.9815308451652527,
+    "y_cons": 0.9999686479568481
+  },
+  {
+    "paper_id": "AFVofardeb",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.27613478899002075,
+    "y_cont": 0.3888956308364868,
+    "y_cons": 0.7209389805793762
+  },
+  {
+    "paper_id": "AJM52ygi6Y",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.5630288124084473,
+    "y_cont": 0.7056817412376404,
+    "y_cons": 0.8795905709266663
+  },
+  {
+    "paper_id": "AMegoEnlpS",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.04592743515968323,
+    "y_cont": 0.19481989741325378,
+    "y_cons": 0.03617284446954727
+  },
+  {
+    "paper_id": "AOlm45AUVS",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9999847412109375,
+    "y_cont": 0.9996839761734009,
+    "y_cons": 0.9999991655349731
+  },
+  {
+    "paper_id": "APy5Vdn8Yl",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.7161170840263367,
+    "y_cont": 0.45850804448127747,
+    "y_cons": 0.954537034034729
+  },
+  {
+    "paper_id": "AQqOC3FKPO",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.060984596610069275,
+    "y_cont": 0.7050092816352844,
+    "y_cons": 0.004191466607153416
+  },
+  {
+    "paper_id": "ARStrjBg3v",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.5061959028244019,
+    "y_cont": 0.8893788456916809,
+    "y_cons": 0.8906573057174683
+  },
+  {
+    "paper_id": "AZTdO6JJKt",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.03241758421063423,
+    "y_cont": 0.03952733799815178,
+    "y_cons": 0.016643885523080826
+  },
+  {
+    "paper_id": "AmEgWDhmTr",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 1.0,
+    "y_cont": 0.9991613626480103,
+    "y_cons": 1.0
+  },
+  {
+    "paper_id": "Axc3ZD1Nds",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.04401712864637375,
+    "y_cont": 0.26532861590385437,
+    "y_cons": 0.006731221918016672
+  },
+  {
+    "paper_id": "B2N0nCVC91",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9269526600837708,
+    "y_cont": 0.9822142720222473,
+    "y_cons": 0.9820690751075745
+  },
+  {
+    "paper_id": "BMqBvRPDhX",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.3016134798526764,
+    "y_cont": 0.3665233552455902,
+    "y_cons": 0.47888070344924927
+  },
+  {
+    "paper_id": "BSBZCa6N3E",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9234499931335449,
+    "y_cont": 0.6243585348129272,
+    "y_cons": 0.9946473240852356
+  },
+  {
+    "paper_id": "BWS5gVjgeY",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.38228604197502136,
+    "y_cont": 0.8849833011627197,
+    "y_cons": 0.6776906847953796
+  },
+  {
+    "paper_id": "BZwXMqu4zG",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9982421398162842,
+    "y_cont": 0.9683724641799927,
+    "y_cons": 0.9998953342437744
+  },
+  {
+    "paper_id": "BaMkS6E2Du",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.05173790827393532,
+    "y_cont": 0.5478882789611816,
+    "y_cons": 0.008259125985205173
+  },
+  {
+    "paper_id": "BkJrXT3e5T",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9007267951965332,
+    "y_cont": 0.9877097606658936,
+    "y_cons": 0.9838465452194214
+  },
+  {
+    "paper_id": "BpyHIrpUOL",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.979741096496582,
+    "y_cont": 0.9812245965003967,
+    "y_cons": 0.9985414743423462
+  },
+  {
+    "paper_id": "CIs9x2ZRgh",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9966944456100464,
+    "y_cont": 0.9963296055793762,
+    "y_cons": 0.9992710947990417
+  },
+  {
+    "paper_id": "CMMpcs9prj",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.178776353597641,
+    "y_cont": 0.40423479676246643,
+    "y_cons": 0.16072887182235718
+  },
+  {
+    "paper_id": "Co9tdrslVG",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.343485027551651,
+    "y_cont": 0.21016579866409302,
+    "y_cons": 0.36683231592178345
+  },
+  {
+    "paper_id": "CrOHzVtWmH",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.15651880204677582,
+    "y_cont": 0.5389353632926941,
+    "y_cons": 0.11498501896858215
+  },
+  {
+    "paper_id": "D5v491uCzm",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.10439697653055191,
+    "y_cont": 0.7383005619049072,
+    "y_cons": 0.0167695302516222
+  },
+  {
+    "paper_id": "DEOV74Idsg",
+    "label": 0,
+    "desk_rejected": true,
+    "neural_score_available": false,
+    "prediction": 0,
+    "score": null,
+    "y_cont": null,
+    "y_cons": null
+  },
+  {
+    "paper_id": "DI4gW8viB6",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.05089610442519188,
+    "y_cont": 0.579574465751648,
+    "y_cons": 0.04702674224972725
+  },
+  {
+    "paper_id": "DLBlR0rea5",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.20307229459285736,
+    "y_cont": 0.6633025407791138,
+    "y_cons": 0.30306077003479004
+  },
+  {
+    "paper_id": "Dc6dgTq2UZ",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.01797877438366413,
+    "y_cont": 0.04546329006552696,
+    "y_cons": 0.00046797373215667903
+  },
+  {
+    "paper_id": "DeVm3YUnpj",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.06857801973819733,
+    "y_cont": 0.6056331992149353,
+    "y_cons": 0.007059528958052397
+  },
+  {
+    "paper_id": "DlZ97cVwr0",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.10902372002601624,
+    "y_cont": 0.3175654709339142,
+    "y_cons": 0.09685005992650986
+  },
+  {
+    "paper_id": "DsIOUoZkVk",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.1154651939868927,
+    "y_cont": 0.3123939633369446,
+    "y_cons": 0.3064073622226715
+  },
+  {
+    "paper_id": "E5ulvtj86q",
+    "label": 0,
+    "desk_rejected": true,
+    "neural_score_available": false,
+    "prediction": 0,
+    "score": null,
+    "y_cont": null,
+    "y_cons": null
+  },
+  {
+    "paper_id": "ERce2rgMQC",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.8515507578849792,
+    "y_cont": 0.5761207342147827,
+    "y_cons": 0.9849275350570679
+  },
+  {
+    "paper_id": "EUSkm2sVJ6",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9563331007957458,
+    "y_cont": 0.9632729887962341,
+    "y_cons": 0.9841550588607788
+  },
+  {
+    "paper_id": "EiYr9ArUFl",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.6982116103172302,
+    "y_cont": 0.2788048982620239,
+    "y_cons": 0.9346199035644531
+  },
+  {
+    "paper_id": "Em6GkQfLKM",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.030765850096940994,
+    "y_cont": 0.04973128065466881,
+    "y_cons": 0.013481619767844677
+  },
+  {
+    "paper_id": "Es4RPNDtmq",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9971969127655029,
+    "y_cont": 0.9882194995880127,
+    "y_cons": 0.9997877478599548
+  },
+  {
+    "paper_id": "EzjsoomYEb",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9997507929801941,
+    "y_cont": 0.9882639646530151,
+    "y_cons": 0.9999860525131226
+  },
+  {
+    "paper_id": "F9iHSa1Iz5",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.020232219249010086,
+    "y_cont": 0.0547412633895874,
+    "y_cons": 0.00022741059365216643
+  },
+  {
+    "paper_id": "FD9sPyS8ve",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.5417826771736145,
+    "y_cont": 0.6450151801109314,
+    "y_cons": 0.8886243104934692
+  },
+  {
+    "paper_id": "FM21yYBhuE",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.07352690398693085,
+    "y_cont": 0.39616018533706665,
+    "y_cons": 0.0888664573431015
+  },
+  {
+    "paper_id": "FfIognyBee",
+    "label": 0,
+    "desk_rejected": true,
+    "neural_score_available": false,
+    "prediction": 0,
+    "score": null,
+    "y_cont": null,
+    "y_cons": null
+  },
+  {
+    "paper_id": "FhLOZF8Tsm",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.086541086435318,
+    "y_cont": 0.4552290737628937,
+    "y_cons": 0.06489592790603638
+  },
+  {
+    "paper_id": "Fx4fFBjn6j",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.005690348334610462,
+    "y_cont": 0.055536530911922455,
+    "y_cons": 3.560969344107434e-05
+  },
+  {
+    "paper_id": "G1n50BMqzm",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.015124035067856312,
+    "y_cont": 0.11147623509168625,
+    "y_cons": 0.00037121179047971964
+  },
+  {
+    "paper_id": "G84F1h2IiD",
+    "label": 0,
+    "desk_rejected": true,
+    "neural_score_available": false,
+    "prediction": 0,
+    "score": null,
+    "y_cont": null,
+    "y_cons": null
+  },
+  {
+    "paper_id": "G9xhvGPtte",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.03462905436754227,
+    "y_cont": 0.10197985917329788,
+    "y_cons": 0.005955468397587538
+  },
+  {
+    "paper_id": "GFgn2LprFR",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9999799728393555,
+    "y_cont": 0.9863049983978271,
+    "y_cons": 0.9999980926513672
+  },
+  {
+    "paper_id": "GZYCCQacwH",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.4362361431121826,
+    "y_cont": 0.6944039463996887,
+    "y_cons": 0.7517045736312866
+  },
+  {
+    "paper_id": "Gi5aWK8tOx",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.1497143656015396,
+    "y_cont": 0.5787164568901062,
+    "y_cons": 0.1546449512243271
+  },
+  {
+    "paper_id": "GtpubstM1D",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9975278973579407,
+    "y_cont": 0.9799020290374756,
+    "y_cons": 0.999544084072113
+  },
+  {
+    "paper_id": "HMrcv7Q4Ub",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.12837578356266022,
+    "y_cont": 0.879179835319519,
+    "y_cons": 0.16504669189453125
+  },
+  {
+    "paper_id": "HNJJEWfo0Z",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.004439019598066807,
+    "y_cont": 0.051190391182899475,
+    "y_cons": 0.007902717217803001
+  },
+  {
+    "paper_id": "HSi4VetQLj",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.042757339775562286,
+    "y_cont": 0.07844623178243637,
+    "y_cons": 0.07084598392248154
+  },
+  {
+    "paper_id": "HVJBFYJrN2",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.8180973529815674,
+    "y_cont": 0.9368419051170349,
+    "y_cons": 0.9488238096237183
+  },
+  {
+    "paper_id": "HYWdlCPtao",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.2970147132873535,
+    "y_cont": 0.34923797845840454,
+    "y_cons": 0.5913583636283875
+  },
+  {
+    "paper_id": "HcY3fbVDqa",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.03249700367450714,
+    "y_cont": 0.04489987716078758,
+    "y_cons": 0.003999489825218916
+  },
+  {
+    "paper_id": "Hlm0cga0sv",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 1.0,
+    "y_cont": 0.9955795407295227,
+    "y_cons": 1.0
+  },
+  {
+    "paper_id": "I4iZmsV4HM",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 1.0,
+    "y_cont": 0.9999444484710693,
+    "y_cons": 1.0
+  },
+  {
+    "paper_id": "IA3wm5vwUl",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.15877529978752136,
+    "y_cont": 0.15763862431049347,
+    "y_cons": 0.27656248211860657
+  },
+  {
+    "paper_id": "IUmj2dw5se",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9997830986976624,
+    "y_cont": 0.975688099861145,
+    "y_cons": 0.9999822378158569
+  },
+  {
+    "paper_id": "IZjBfdVRB0",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.09272904694080353,
+    "y_cont": 0.9050343632698059,
+    "y_cons": 0.11597644537687302
+  },
+  {
+    "paper_id": "Iyrtb9EJBp",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.023419693112373352,
+    "y_cont": 0.434330552816391,
+    "y_cons": 0.0026537447702139616
+  },
+  {
+    "paper_id": "J6qrIjTzoM",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.8788009881973267,
+    "y_cont": 0.8215348720550537,
+    "y_cons": 0.9818893671035767
+  },
+  {
+    "paper_id": "KD5nJUgeW4",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.03012275882065296,
+    "y_cont": 0.16705405712127686,
+    "y_cons": 0.008519572205841541
+  },
+  {
+    "paper_id": "KHTkRhq2aB",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.033285368233919144,
+    "y_cont": 0.411944717168808,
+    "y_cons": 0.0007978539797477424
+  },
+  {
+    "paper_id": "KlalQu2423",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.19774129986763,
+    "y_cont": 0.0686502680182457,
+    "y_cons": 0.7556270360946655
+  },
+  {
+    "paper_id": "Ku1tUKnAnC",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.09707744419574738,
+    "y_cont": 0.41101616621017456,
+    "y_cons": 0.02656104601919651
+  },
+  {
+    "paper_id": "LM4PYXBId5",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.7110375761985779,
+    "y_cont": 0.7431695461273193,
+    "y_cons": 0.8888251185417175
+  },
+  {
+    "paper_id": "LO4MEPoqrG",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.0446707159280777,
+    "y_cont": 0.20258073508739471,
+    "y_cons": 0.05154814198613167
+  },
+  {
+    "paper_id": "LYawG8YkPa",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.5775948762893677,
+    "y_cont": 0.6715621948242188,
+    "y_cons": 0.9627875089645386
+  },
+  {
+    "paper_id": "Lbx9zdURxe",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9995498061180115,
+    "y_cont": 0.9937846660614014,
+    "y_cons": 0.9999896287918091
+  },
+  {
+    "paper_id": "M2g647Femt",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9937425255775452,
+    "y_cont": 0.43357396125793457,
+    "y_cons": 0.9992031455039978
+  },
+  {
+    "paper_id": "M5t0WvjfCg",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.8185729384422302,
+    "y_cont": 0.968018114566803,
+    "y_cons": 0.9690631628036499
+  },
+  {
+    "paper_id": "MKpiaqh7R0",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.5750779509544373,
+    "y_cont": 0.942433774471283,
+    "y_cons": 0.7148779630661011
+  },
+  {
+    "paper_id": "MQXrTMonT1",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.017741641029715538,
+    "y_cont": 0.10523145645856857,
+    "y_cons": 0.008316737599670887
+  },
+  {
+    "paper_id": "MhD9rLeU31",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.4831151068210602,
+    "y_cont": 0.38183578848838806,
+    "y_cons": 0.8510260581970215
+  },
+  {
+    "paper_id": "MjhTb4gwFP",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9150928854942322,
+    "y_cont": 0.7365331649780273,
+    "y_cons": 0.9091296792030334
+  },
+  {
+    "paper_id": "N4rYbQowE3",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9853224754333496,
+    "y_cont": 0.08983899652957916,
+    "y_cons": 0.9995505213737488
+  },
+  {
+    "paper_id": "NcKUcd4EkA",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.43753233551979065,
+    "y_cont": 0.24564707279205322,
+    "y_cons": 0.8156507015228271
+  },
+  {
+    "paper_id": "Nh1w3ZnDaH",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.6596819758415222,
+    "y_cont": 0.7327152490615845,
+    "y_cons": 0.9164226055145264
+  },
+  {
+    "paper_id": "Nx8lVqyKeZ",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.48005324602127075,
+    "y_cont": 0.14541864395141602,
+    "y_cons": 0.8354596495628357
+  },
+  {
+    "paper_id": "O2CG9B2k9Q",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.12915058434009552,
+    "y_cont": 0.17701274156570435,
+    "y_cons": 0.011422048322856426
+  },
+  {
+    "paper_id": "O7wTfBLSFn",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.07746667414903641,
+    "y_cont": 0.19298593699932098,
+    "y_cons": 0.019940298050642014
+  },
+  {
+    "paper_id": "OX4Tk43uwv",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.025797681882977486,
+    "y_cont": 0.08853425085544586,
+    "y_cons": 0.00972554087638855
+  },
+  {
+    "paper_id": "OjP6LUrw1O",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.06978896260261536,
+    "y_cont": 0.4266347289085388,
+    "y_cons": 0.015684211626648903
+  },
+  {
+    "paper_id": "OspqtLVUN5",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9631054401397705,
+    "y_cont": 0.9664691090583801,
+    "y_cons": 0.9954026937484741
+  },
+  {
+    "paper_id": "Oz9FTPINRe",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.08458397537469864,
+    "y_cont": 0.19158916175365448,
+    "y_cons": 0.2781875729560852
+  },
+  {
+    "paper_id": "P7f55HQtV8",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.200527623295784,
+    "y_cont": 0.7450128197669983,
+    "y_cons": 0.5813968181610107
+  },
+  {
+    "paper_id": "PGNdDfsI6C",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.6049116849899292,
+    "y_cont": 0.9605452418327332,
+    "y_cons": 0.8732235431671143
+  },
+  {
+    "paper_id": "PLYqJVV7dm",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.0703229084610939,
+    "y_cont": 0.020580008625984192,
+    "y_cons": 0.011501419357955456
+  },
+  {
+    "paper_id": "PgVo0t9rC2",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.039798349142074585,
+    "y_cont": 0.08468964695930481,
+    "y_cons": 0.004659183789044619
+  },
+  {
+    "paper_id": "QFaj7InstQ",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.7884893417358398,
+    "y_cont": 0.4038343131542206,
+    "y_cons": 0.9457529187202454
+  },
+  {
+    "paper_id": "Qny1ufReka",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.43024468421936035,
+    "y_cont": 0.9799228310585022,
+    "y_cons": 0.7025424242019653
+  },
+  {
+    "paper_id": "RAC3ng3TSN",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.8949567675590515,
+    "y_cont": 0.9375295042991638,
+    "y_cons": 0.9428313374519348
+  },
+  {
+    "paper_id": "RDVrlWAb7K",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.999913215637207,
+    "y_cont": 0.996063768863678,
+    "y_cons": 0.999993085861206
+  },
+  {
+    "paper_id": "RHISYSlLHf",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.11844134330749512,
+    "y_cont": 0.40444818139076233,
+    "y_cons": 0.27952688932418823
+  },
+  {
+    "paper_id": "Rc8z5wLzBF",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.7363551259040833,
+    "y_cont": 0.5338913202285767,
+    "y_cons": 0.9498463869094849
+  },
+  {
+    "paper_id": "RoN6M3i7gJ",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.5698115825653076,
+    "y_cont": 0.910724937915802,
+    "y_cons": 0.9137883186340332
+  },
+  {
+    "paper_id": "Rwj3i0xJiU",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.6151269674301147,
+    "y_cont": 0.9497688412666321,
+    "y_cons": 0.7229601740837097
+  },
+  {
+    "paper_id": "SEjdainnpB",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9999959468841553,
+    "y_cont": 0.9387413859367371,
+    "y_cons": 0.9999995231628418
+  },
+  {
+    "paper_id": "SQnitDuow6",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.8838239312171936,
+    "y_cont": 0.8870954513549805,
+    "y_cons": 0.9901788234710693
+  },
+  {
+    "paper_id": "ST6i7VMyYn",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.01223978865891695,
+    "y_cont": 0.20448380708694458,
+    "y_cons": 0.00022184303088579327
+  },
+  {
+    "paper_id": "SThJXvucjQ",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.419293612241745,
+    "y_cont": 0.8163138628005981,
+    "y_cons": 0.6852667927742004
+  },
+  {
+    "paper_id": "SUEXRbzq9l",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.18853111565113068,
+    "y_cont": 0.7352656126022339,
+    "y_cons": 0.24036180973052979
+  },
+  {
+    "paper_id": "SXtl7NRyE5",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9986104965209961,
+    "y_cont": 0.9972088932991028,
+    "y_cons": 0.9998220801353455
+  },
+  {
+    "paper_id": "SgymXhOEA5",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.013071116991341114,
+    "y_cont": 0.04040048271417618,
+    "y_cons": 0.0004337685531936586
+  },
+  {
+    "paper_id": "SjMtxqdQ73",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.8596377372741699,
+    "y_cont": 0.9895973801612854,
+    "y_cons": 0.9844048619270325
+  },
+  {
+    "paper_id": "Svt3SGy0yd",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.02619987726211548,
+    "y_cont": 0.05751745402812958,
+    "y_cons": 0.0022126452531665564
+  },
+  {
+    "paper_id": "SvydqVoHrp",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.28802621364593506,
+    "y_cont": 0.7653996348381042,
+    "y_cons": 0.772809624671936
+  },
+  {
+    "paper_id": "T8PzwgYgmn",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.8416003584861755,
+    "y_cont": 0.9223171472549438,
+    "y_cons": 0.9604569673538208
+  },
+  {
+    "paper_id": "TEkoMEjf7E",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.793241560459137,
+    "y_cont": 0.9785877466201782,
+    "y_cons": 0.9302106499671936
+  },
+  {
+    "paper_id": "TdqaZbQvdi",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.00922416616231203,
+    "y_cont": 0.0692242756485939,
+    "y_cons": 0.0062606725841760635
+  },
+  {
+    "paper_id": "ThhQyIruEs",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9999045133590698,
+    "y_cont": 0.9543142914772034,
+    "y_cons": 0.9999938011169434
+  },
+  {
+    "paper_id": "Tn6lrFbiP4",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.02594425529241562,
+    "y_cont": 0.44126999378204346,
+    "y_cons": 0.0026493447367101908
+  },
+  {
+    "paper_id": "TwMLUpPg8G",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.13273942470550537,
+    "y_cont": 0.4572176933288574,
+    "y_cons": 0.27186113595962524
+  },
+  {
+    "paper_id": "U1DjXQeJRx",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.035972680896520615,
+    "y_cont": 0.578119695186615,
+    "y_cons": 0.04714589565992355
+  },
+  {
+    "paper_id": "U2FQXhGvip",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.36109086871147156,
+    "y_cont": 0.30274128913879395,
+    "y_cons": 0.7879292368888855
+  },
+  {
+    "paper_id": "UFBabPTgr2",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.03556769713759422,
+    "y_cont": 0.019057312980294228,
+    "y_cons": 0.00042903030407615006
+  },
+  {
+    "paper_id": "UHPnqSTBPO",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.43645283579826355,
+    "y_cont": 0.7407165169715881,
+    "y_cons": 0.8952153921127319
+  },
+  {
+    "paper_id": "UapxTvxB3N",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.20735567808151245,
+    "y_cont": 0.9174946546554565,
+    "y_cons": 0.04616018012166023
+  },
+  {
+    "paper_id": "Usk4KzBxLW",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.2582780122756958,
+    "y_cont": 0.7208003997802734,
+    "y_cons": 0.12051036953926086
+  },
+  {
+    "paper_id": "UstOpZCESc",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.2359897792339325,
+    "y_cont": 0.8732118010520935,
+    "y_cons": 0.5566269755363464
+  },
+  {
+    "paper_id": "UtFoFyPYQo",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.009119542315602303,
+    "y_cont": 0.025088297203183174,
+    "y_cons": 0.0010613615158945322
+  },
+  {
+    "paper_id": "UvpuGrd6ey",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.23098056018352509,
+    "y_cont": 0.7948464751243591,
+    "y_cons": 0.5004016160964966
+  },
+  {
+    "paper_id": "V71ITh2w40",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9999346733093262,
+    "y_cont": 0.6414080858230591,
+    "y_cons": 0.9999985694885254
+  },
+  {
+    "paper_id": "VNckp7JEHn",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.024049345403909683,
+    "y_cont": 0.12219180166721344,
+    "y_cons": 0.004820933565497398
+  },
+  {
+    "paper_id": "VaowElpVzd",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.7934828400611877,
+    "y_cont": 0.9621351361274719,
+    "y_cons": 0.9564018249511719
+  },
+  {
+    "paper_id": "Vf5ZUalFk8",
+    "label": 0,
+    "desk_rejected": true,
+    "neural_score_available": false,
+    "prediction": 0,
+    "score": null,
+    "y_cont": null,
+    "y_cons": null
+  },
+  {
+    "paper_id": "VoayJihXra",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.5125483870506287,
+    "y_cont": 0.9628546237945557,
+    "y_cons": 0.8430423140525818
+  },
+  {
+    "paper_id": "VxIetsMu3G",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.09806928038597107,
+    "y_cont": 0.7507619857788086,
+    "y_cons": 0.03931581228971481
+  },
+  {
+    "paper_id": "VxvnV6slP0",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.7813753485679626,
+    "y_cont": 0.9478591084480286,
+    "y_cons": 0.9751135110855103
+  },
+  {
+    "paper_id": "Vz0CWFMPUe",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.08851858228445053,
+    "y_cont": 0.530926525592804,
+    "y_cons": 0.22719590365886688
+  },
+  {
+    "paper_id": "W49UjcpGxx",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.12276876717805862,
+    "y_cont": 0.8325818181037903,
+    "y_cons": 0.10906162858009338
+  },
+  {
+    "paper_id": "WG7GzGx3G9",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.11991674453020096,
+    "y_cont": 0.9057501554489136,
+    "y_cons": 0.06548909097909927
+  },
+  {
+    "paper_id": "WQwy1rW60F",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.8545799255371094,
+    "y_cont": 0.44206729531288147,
+    "y_cons": 0.9749959707260132
+  },
+  {
+    "paper_id": "WVBzN1HIFS",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.6635096669197083,
+    "y_cont": 0.8112770318984985,
+    "y_cons": 0.9630131125450134
+  },
+  {
+    "paper_id": "Wl5HGuFYVp",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.28597742319107056,
+    "y_cont": 0.3764928877353668,
+    "y_cons": 0.5476372838020325
+  },
+  {
+    "paper_id": "WpXq5n8yLb",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.7374661564826965,
+    "y_cont": 0.8732463717460632,
+    "y_cons": 0.9597125053405762
+  },
+  {
+    "paper_id": "XCP0MOMLPo",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.053085677325725555,
+    "y_cont": 0.10099666565656662,
+    "y_cons": 0.015973439440131187
+  },
+  {
+    "paper_id": "XsgHl54yO7",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9399049878120422,
+    "y_cont": 0.872313380241394,
+    "y_cons": 0.9867421984672546
+  },
+  {
+    "paper_id": "XvA1Mn9OFy",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.09055362641811371,
+    "y_cont": 0.07573059946298599,
+    "y_cons": 0.15572518110275269
+  },
+  {
+    "paper_id": "Y2RW9EVwhT",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.14438597857952118,
+    "y_cont": 0.8421091437339783,
+    "y_cons": 0.5442747473716736
+  },
+  {
+    "paper_id": "Y71rktd4oT",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.691103458404541,
+    "y_cont": 0.7599530220031738,
+    "y_cons": 0.8392048478126526
+  },
+  {
+    "paper_id": "YOpa6dTrpt",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.26887863874435425,
+    "y_cont": 0.638505756855011,
+    "y_cons": 0.8112223148345947
+  },
+  {
+    "paper_id": "YSA0QeYnDd",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.17641620337963104,
+    "y_cont": 0.4271548092365265,
+    "y_cons": 0.2955312728881836
+  },
+  {
+    "paper_id": "YVsiB41ifI",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.5509756803512573,
+    "y_cont": 0.36776623129844666,
+    "y_cons": 0.9261977076530457
+  },
+  {
+    "paper_id": "YhfrKB3Ah7",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.34068378806114197,
+    "y_cont": 0.9390583038330078,
+    "y_cons": 0.7479100227355957
+  },
+  {
+    "paper_id": "YkmbJSHjj7",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.07709389179944992,
+    "y_cont": 0.2847294211387634,
+    "y_cons": 0.008005845360457897
+  },
+  {
+    "paper_id": "YuHQTo6G9S",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9999998807907104,
+    "y_cont": 0.9975071549415588,
+    "y_cons": 1.0
+  },
+  {
+    "paper_id": "ZLtWAhkWJm",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.8472832441329956,
+    "y_cont": 0.6786034107208252,
+    "y_cons": 0.9650639295578003
+  },
+  {
+    "paper_id": "ZcBhd1F7PA",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.12121758610010147,
+    "y_cont": 0.47689327597618103,
+    "y_cons": 0.0021362402476370335
+  },
+  {
+    "paper_id": "Zes7Wyif8G",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.40764132142066956,
+    "y_cont": 0.7246456146240234,
+    "y_cons": 0.7738967537879944
+  },
+  {
+    "paper_id": "ZhXJNUEOr9",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9573646187782288,
+    "y_cont": 0.6124705076217651,
+    "y_cons": 0.9825831651687622
+  },
+  {
+    "paper_id": "Zs8Z3sgnAA",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.09630753099918365,
+    "y_cont": 0.7840946316719055,
+    "y_cons": 0.2678418755531311
+  },
+  {
+    "paper_id": "aIMi2lOKIn",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9988254904747009,
+    "y_cont": 0.9549961686134338,
+    "y_cons": 0.9999158382415771
+  },
+  {
+    "paper_id": "aQj9Ifxrl6",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9991544485092163,
+    "y_cont": 0.9951987862586975,
+    "y_cons": 0.9998879432678223
+  },
+  {
+    "paper_id": "aSy2nYwiZ2",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.08348609507083893,
+    "y_cont": 0.9660965800285339,
+    "y_cons": 0.1097579300403595
+  },
+  {
+    "paper_id": "anN4a8h4od",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.045952919870615005,
+    "y_cont": 0.31532952189445496,
+    "y_cons": 0.07550190389156342
+  },
+  {
+    "paper_id": "b3CzCCCILJ",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9816243052482605,
+    "y_cont": 0.904951810836792,
+    "y_cons": 0.9970110654830933
+  },
+  {
+    "paper_id": "b9VSMQZl0j",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9109542965888977,
+    "y_cont": 0.8637830018997192,
+    "y_cons": 0.9922784566879272
+  },
+  {
+    "paper_id": "bBUhlynfRX",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.6985300183296204,
+    "y_cont": 0.8973211646080017,
+    "y_cons": 0.8684906363487244
+  },
+  {
+    "paper_id": "bSSFERgkFn",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.13172738254070282,
+    "y_cont": 0.020383689552545547,
+    "y_cons": 0.07893006503582001
+  },
+  {
+    "paper_id": "bT2iAIYFAg",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.0512927882373333,
+    "y_cont": 0.04196330904960632,
+    "y_cons": 0.004297375679016113
+  },
+  {
+    "paper_id": "bhOysNJvWm",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.13489632308483124,
+    "y_cont": 0.8674502968788147,
+    "y_cons": 0.12533019483089447
+  },
+  {
+    "paper_id": "cCRlEvjrx4",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9999430179595947,
+    "y_cont": 0.9961584210395813,
+    "y_cons": 0.9999948740005493
+  },
+  {
+    "paper_id": "cCcaJzPAnb",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.4834554195404053,
+    "y_cont": 0.8182178735733032,
+    "y_cons": 0.7717196345329285
+  },
+  {
+    "paper_id": "cSHBZ4U9eO",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.00014179549179971218,
+    "y_cont": 0.03860900178551674,
+    "y_cons": 9.321927791461349e-06
+  },
+  {
+    "paper_id": "cWEfRkYj46",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9998830556869507,
+    "y_cont": 0.9804213047027588,
+    "y_cons": 0.9999914169311523
+  },
+  {
+    "paper_id": "cWGCkd7mCp",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9999817609786987,
+    "y_cont": 0.9865610003471375,
+    "y_cons": 0.9999977350234985
+  },
+  {
+    "paper_id": "cbFqqtJGtA",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.4211738109588623,
+    "y_cont": 0.6353952288627625,
+    "y_cons": 0.8823562860488892
+  },
+  {
+    "paper_id": "cho9iE9POr",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9536406993865967,
+    "y_cont": 0.983233630657196,
+    "y_cons": 0.9924998879432678
+  },
+  {
+    "paper_id": "dNunnVB4W6",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.43117231130599976,
+    "y_cont": 0.47407954931259155,
+    "y_cons": 0.7407791018486023
+  },
+  {
+    "paper_id": "dUiMNQHYXG",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.28613051772117615,
+    "y_cont": 0.10265318304300308,
+    "y_cons": 0.724535346031189
+  },
+  {
+    "paper_id": "e2ONKX6qzJ",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.978807806968689,
+    "y_cont": 0.9229311347007751,
+    "y_cons": 0.9967175126075745
+  },
+  {
+    "paper_id": "e5jGTEiJMT",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.6724197864532471,
+    "y_cont": 0.8984391689300537,
+    "y_cons": 0.8997650146484375
+  },
+  {
+    "paper_id": "eGqQyTAbXC",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.02663305588066578,
+    "y_cont": 0.4634491801261902,
+    "y_cons": 0.0020098129753023386
+  },
+  {
+    "paper_id": "eHfq8Q3LeD",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.31643930077552795,
+    "y_cont": 0.742274820804596,
+    "y_cons": 0.8418359160423279
+  },
+  {
+    "paper_id": "eVsSjNRuAp",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.0717003345489502,
+    "y_cont": 0.08437159657478333,
+    "y_cons": 0.1445242315530777
+  },
+  {
+    "paper_id": "elTJBP7Fbv",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.10329092293977737,
+    "y_cont": 0.9046671986579895,
+    "y_cons": 0.24638919532299042
+  },
+  {
+    "paper_id": "eq8jOD0tgl",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.16091562807559967,
+    "y_cont": 0.6485195159912109,
+    "y_cons": 0.505204975605011
+  },
+  {
+    "paper_id": "fYOl9leH72",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.12812170386314392,
+    "y_cont": 0.38732314109802246,
+    "y_cons": 0.07960907369852066
+  },
+  {
+    "paper_id": "frsg32u0rO",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.14062157273292542,
+    "y_cont": 0.7603343725204468,
+    "y_cons": 0.6153733134269714
+  },
+  {
+    "paper_id": "fvyuKLTC3s",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.07815875858068466,
+    "y_cont": 0.04136348143219948,
+    "y_cons": 0.029155917465686798
+  },
+  {
+    "paper_id": "gW4bdLwypB",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.317593514919281,
+    "y_cont": 0.6088528633117676,
+    "y_cons": 0.40187543630599976
+  },
+  {
+    "paper_id": "ga1sPJen12",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.026853060349822044,
+    "y_cont": 0.4416086971759796,
+    "y_cons": 0.026803093031048775
+  },
+  {
+    "paper_id": "gye2U9uNXx",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9991509914398193,
+    "y_cont": 0.5113285183906555,
+    "y_cons": 0.9998207688331604
+  },
+  {
+    "paper_id": "h3wbI8Uk1Z",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9999983310699463,
+    "y_cont": 0.996414303779602,
+    "y_cons": 0.9999998807907104
+  },
+  {
+    "paper_id": "hBGavkf61a",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9999995231628418,
+    "y_cont": 0.9933049082756042,
+    "y_cons": 1.0
+  },
+  {
+    "paper_id": "hJDTuVQcQp",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.036630645394325256,
+    "y_cont": 0.12850718200206757,
+    "y_cons": 0.0013633092166855931
+  },
+  {
+    "paper_id": "hQ2TUZmse1",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.11198693513870239,
+    "y_cont": 0.5610659718513489,
+    "y_cons": 0.046894438564777374
+  },
+  {
+    "paper_id": "hRwxZmcvW9",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 1.0,
+    "y_cont": 0.9997660517692566,
+    "y_cons": 1.0
+  },
+  {
+    "paper_id": "hUD9ugK2OH",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.15943053364753723,
+    "y_cont": 0.6755704879760742,
+    "y_cons": 0.3862551152706146
+  },
+  {
+    "paper_id": "i7k2sXSW1b",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.41219133138656616,
+    "y_cont": 0.0844375491142273,
+    "y_cons": 0.9114866852760315
+  },
+  {
+    "paper_id": "iGV6Sg5bI0",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.869004487991333,
+    "y_cont": 0.8062878251075745,
+    "y_cons": 0.9761450886726379
+  },
+  {
+    "paper_id": "iMJpmcYucq",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.09713777154684067,
+    "y_cont": 0.33026984333992004,
+    "y_cons": 0.0833531990647316
+  },
+  {
+    "paper_id": "iVxxgZlXh6",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9994893074035645,
+    "y_cont": 0.9555515050888062,
+    "y_cons": 0.9999592304229736
+  },
+  {
+    "paper_id": "iv6Sw43IMl",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.025471752509474754,
+    "y_cont": 0.08468375355005264,
+    "y_cons": 0.002050599083304405
+  },
+  {
+    "paper_id": "j1OucVFZMJ",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.15298905968666077,
+    "y_cont": 0.4095969498157501,
+    "y_cons": 0.018355678766965866
+  },
+  {
+    "paper_id": "j3U6CJLhqw",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.14359664916992188,
+    "y_cont": 0.21370163559913635,
+    "y_cons": 0.2875356376171112
+  },
+  {
+    "paper_id": "j6GIg0peoS",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.08751306682825089,
+    "y_cont": 0.4785139560699463,
+    "y_cons": 0.022532980889081955
+  },
+  {
+    "paper_id": "jl9lHkQrrI",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.04439142346382141,
+    "y_cont": 0.06824874132871628,
+    "y_cons": 0.010718220844864845
+  },
+  {
+    "paper_id": "jw7P4MHLWw",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 1.0,
+    "y_cont": 0.9995967745780945,
+    "y_cons": 1.0
+  },
+  {
+    "paper_id": "k2uUeLCrQq",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9870184659957886,
+    "y_cont": 0.8933699727058411,
+    "y_cons": 0.9991303086280823
+  },
+  {
+    "paper_id": "kwCHcaeHrf",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9970288872718811,
+    "y_cont": 0.9624643325805664,
+    "y_cons": 0.9998501539230347
+  },
+  {
+    "paper_id": "kymuzakf7V",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.1725507378578186,
+    "y_cont": 0.24112437665462494,
+    "y_cons": 0.25609585642814636
+  },
+  {
+    "paper_id": "l30moNjSY9",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9999986886978149,
+    "y_cont": 0.9988476037979126,
+    "y_cons": 0.9999997615814209
+  },
+  {
+    "paper_id": "lXE5lB6ppV",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.12241189181804657,
+    "y_cont": 0.629379391670227,
+    "y_cons": 0.3091098964214325
+  },
+  {
+    "paper_id": "llSiIJosDj",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.172358438372612,
+    "y_cont": 0.5651004910469055,
+    "y_cons": 0.2850779592990875
+  },
+  {
+    "paper_id": "lsvGqR6OTf",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9999086856842041,
+    "y_cont": 0.999782383441925,
+    "y_cons": 0.9999979734420776
+  },
+  {
+    "paper_id": "mNkPAY3kvk",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9810390472412109,
+    "y_cont": 0.9570372700691223,
+    "y_cons": 0.9918656945228577
+  },
+  {
+    "paper_id": "mUMvr33FTu",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9861986637115479,
+    "y_cont": 0.9725853800773621,
+    "y_cons": 0.9989882111549377
+  },
+  {
+    "paper_id": "myYKk4Qz3l",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.017634596675634384,
+    "y_cont": 0.09968823939561844,
+    "y_cons": 0.0016752626979723573
+  },
+  {
+    "paper_id": "nKVYQOgD0q",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.20478622615337372,
+    "y_cont": 0.5384427309036255,
+    "y_cons": 0.30420103669166565
+  },
+  {
+    "paper_id": "nWT6LxbuGi",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.05911341682076454,
+    "y_cont": 0.7060555815696716,
+    "y_cons": 0.03051653504371643
+  },
+  {
+    "paper_id": "nXTpz8pTHK",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.12748929858207703,
+    "y_cont": 0.8790336847305298,
+    "y_cons": 0.2140883356332779
+  },
+  {
+    "paper_id": "omM5m7mRy5",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.048384085297584534,
+    "y_cont": 0.1449195295572281,
+    "y_cons": 0.027374235913157463
+  },
+  {
+    "paper_id": "p1TBYyqy8v",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9915516376495361,
+    "y_cont": 0.9742164611816406,
+    "y_cons": 0.9995844960212708
+  },
+  {
+    "paper_id": "pPK6sNbFWV",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.474730521440506,
+    "y_cont": 0.2780397832393646,
+    "y_cons": 0.7482045292854309
+  },
+  {
+    "paper_id": "pTqsapWIPo",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.15934216976165771,
+    "y_cont": 0.575686514377594,
+    "y_cons": 0.07184301316738129
+  },
+  {
+    "paper_id": "ppcVng610J",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.8465195298194885,
+    "y_cont": 0.8343379497528076,
+    "y_cons": 0.9799764156341553
+  },
+  {
+    "paper_id": "pqxSDbX8XT",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.48077496886253357,
+    "y_cont": 0.5783218145370483,
+    "y_cons": 0.8956080675125122
+  },
+  {
+    "paper_id": "puTxuiK2qO",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9999978542327881,
+    "y_cont": 0.9929322004318237,
+    "y_cons": 0.9999997615814209
+  },
+  {
+    "paper_id": "pw0fKwi0Pj",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.20811839401721954,
+    "y_cont": 0.3654205799102783,
+    "y_cons": 0.5977932214736938
+  },
+  {
+    "paper_id": "pzasy8KRWK",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.03215046599507332,
+    "y_cont": 0.02877017855644226,
+    "y_cons": 0.004510256927460432
+  },
+  {
+    "paper_id": "q9T51gF0fr",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.036152005195617676,
+    "y_cont": 0.21709351241588593,
+    "y_cons": 0.016009869053959846
+  },
+  {
+    "paper_id": "qi5dkmEE91",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.12704820930957794,
+    "y_cont": 0.14643603563308716,
+    "y_cons": 0.503224790096283
+  },
+  {
+    "paper_id": "qiluFujVc8",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.886798083782196,
+    "y_cont": 0.972804069519043,
+    "y_cons": 0.9722909331321716
+  },
+  {
+    "paper_id": "qkzPr74cMx",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.05362261086702347,
+    "y_cont": 0.26750603318214417,
+    "y_cons": 0.19283343851566315
+  },
+  {
+    "paper_id": "qvwcK4Uz8z",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9924494028091431,
+    "y_cont": 0.9802781939506531,
+    "y_cons": 0.9988273978233337
+  },
+  {
+    "paper_id": "r8t6OsLP2s",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.11930903792381287,
+    "y_cont": 0.3207942247390747,
+    "y_cons": 0.24277617037296295
+  },
+  {
+    "paper_id": "rLySPkyl3S",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.11569084227085114,
+    "y_cont": 0.4319104850292206,
+    "y_cons": 0.08401939272880554
+  },
+  {
+    "paper_id": "rMOhA1JNPo",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9070937633514404,
+    "y_cont": 0.9727113246917725,
+    "y_cons": 0.99399334192276
+  },
+  {
+    "paper_id": "rN7Ewo2lV4",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.08127753436565399,
+    "y_cont": 0.14355482161045074,
+    "y_cons": 0.10857002437114716
+  },
+  {
+    "paper_id": "rO5BVBwgiv",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.09718608111143112,
+    "y_cont": 0.8601747155189514,
+    "y_cons": 0.2829904556274414
+  },
+  {
+    "paper_id": "roNSXZpUDN",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.023737339302897453,
+    "y_cont": 0.19356465339660645,
+    "y_cons": 0.001283800695091486
+  },
+  {
+    "paper_id": "rrn6XXB3u0",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.03776824101805687,
+    "y_cont": 0.10784181952476501,
+    "y_cons": 0.0009689766447991133
+  },
+  {
+    "paper_id": "s20W12XTF8",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.6091016530990601,
+    "y_cont": 0.5018311738967896,
+    "y_cons": 0.9266061186790466
+  },
+  {
+    "paper_id": "sMWkTWh2JF",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.6323798298835754,
+    "y_cont": 0.7118204236030579,
+    "y_cons": 0.8639753460884094
+  },
+  {
+    "paper_id": "sRdByVBvZq",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.07526247203350067,
+    "y_cont": 0.15526913106441498,
+    "y_cons": 0.1014665886759758
+  },
+  {
+    "paper_id": "sVNfWhtaJC",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.4397962987422943,
+    "y_cont": 0.9165856838226318,
+    "y_cons": 0.8428890705108643
+  },
+  {
+    "paper_id": "sb7qHFYwBc",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9999998807907104,
+    "y_cont": 0.9936483502388,
+    "y_cons": 1.0
+  },
+  {
+    "paper_id": "scozdyKzET",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.47255438566207886,
+    "y_cont": 0.0637151375412941,
+    "y_cons": 0.9189282059669495
+  },
+  {
+    "paper_id": "swvURjrt8z",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9970453381538391,
+    "y_cont": 0.9888134598731995,
+    "y_cons": 0.9997989535331726
+  },
+  {
+    "paper_id": "t73rC2GJQJ",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.16010800004005432,
+    "y_cont": 0.4086405634880066,
+    "y_cons": 0.24327430129051208
+  },
+  {
+    "paper_id": "tBom4xOW1H",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.41968783736228943,
+    "y_cont": 0.955445408821106,
+    "y_cons": 0.8097946643829346
+  },
+  {
+    "paper_id": "tIBAOcAvn4",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.15416909754276276,
+    "y_cont": 0.7641535401344299,
+    "y_cons": 0.08397167176008224
+  },
+  {
+    "paper_id": "teE4pl9ftK",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9999798536300659,
+    "y_cont": 0.9961557984352112,
+    "y_cons": 0.9999960660934448
+  },
+  {
+    "paper_id": "todLTYB1I7",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.1006360799074173,
+    "y_cont": 0.20876802504062653,
+    "y_cons": 0.07353246957063675
+  },
+  {
+    "paper_id": "tp1QiTH2aa",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.23901793360710144,
+    "y_cont": 0.793174147605896,
+    "y_cons": 0.3942779004573822
+  },
+  {
+    "paper_id": "ttq44QjKda",
+    "label": 1,
+    "desk_rejected": true,
+    "neural_score_available": false,
+    "prediction": 0,
+    "score": null,
+    "y_cont": null,
+    "y_cons": null
+  },
+  {
+    "paper_id": "twEvvkQqPS",
+    "label": 1,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.0520428903400898,
+    "y_cont": 0.7528712749481201,
+    "y_cons": 0.0011174179380759597
+  },
+  {
+    "paper_id": "uDjuCpQH5N",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.9667097330093384,
+    "y_cont": 0.2021004557609558,
+    "y_cons": 0.995775043964386
+  },
+  {
+    "paper_id": "uPwe2w78Wx",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 1,
+    "score": 0.11319310963153839,
+    "y_cont": 0.27466678619384766,
+    "y_cons": 0.24076594412326813
+  },
+  {
+    "paper_id": "uXmRmaF5g0",
+    "label": 0,
+    "desk_rejected": false,
+    "neural_score_available": true,
+    "prediction": 0,
+    "score": 0.023431381210684776,
+    "y_cont": 0.05282963812351227,
+    "y_cons": 0.0008506065933033824
+  }
+]

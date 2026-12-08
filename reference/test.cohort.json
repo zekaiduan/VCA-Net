@@ -1,0 +1,2992 @@
+[
+  {
+    "paper_id": "06B23UkNid",
+    "family_id": "06B23UkNid",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "0Ra0E43kK0",
+    "family_id": "0Ra0E43kK0",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "0e26yMOCbd",
+    "family_id": "0e26yMOCbd",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "0sJ8TqOLGS",
+    "family_id": "0sJ8TqOLGS",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "0sary0UZn5",
+    "family_id": "0sary0UZn5",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "10vaHIOdEe",
+    "family_id": "10vaHIOdEe",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "1DEHVMDBaO",
+    "family_id": "1DEHVMDBaO",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "1DVgysiIt7",
+    "family_id": "1DVgysiIt7",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "1S8ndwxMts",
+    "family_id": "1S8ndwxMts",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "1YlfHUVq7q",
+    "family_id": "1YlfHUVq7q",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "2P4p4RxUxT",
+    "family_id": "2P4p4RxUxT",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "2bIQBDSfRk",
+    "family_id": "2bIQBDSfRk",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "2l301qUdor",
+    "family_id": "2l301qUdor",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "31ssWC2gL8",
+    "family_id": "31ssWC2gL8",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "38No4B8sx6",
+    "family_id": "38No4B8sx6",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "3rSeDrPj4B",
+    "family_id": "3rSeDrPj4B",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "49jkevjF6x",
+    "family_id": "49jkevjF6x",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "4LiegvCeQD",
+    "family_id": "4LiegvCeQD",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "5J9B7Sb8rO",
+    "family_id": "5J9B7Sb8rO",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "5dcnU4gihd",
+    "family_id": "5dcnU4gihd",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "5sdUTpDlbX",
+    "family_id": "5sdUTpDlbX",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "6Vx28LSR7f",
+    "family_id": "6Vx28LSR7f",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "6cQ6cBqzV3",
+    "family_id": "6cQ6cBqzV3",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "6xqPekRv7f",
+    "family_id": "6xqPekRv7f",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "72OSO38a2z",
+    "family_id": "72OSO38a2z",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "7L2bpe7lfm",
+    "family_id": "7L2bpe7lfm",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "7PQnFTbizU",
+    "family_id": "7PQnFTbizU",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "7XrVS0K8yr",
+    "family_id": "7XrVS0K8yr",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "7k4HVhUS9k",
+    "family_id": "7k4HVhUS9k",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "7p8CcxP1Xc",
+    "family_id": "7p8CcxP1Xc",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "7qMrDf9zFU",
+    "family_id": "7qMrDf9zFU",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "7ut8T9iJ7P",
+    "family_id": "7ut8T9iJ7P",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "7wuJMvK639",
+    "family_id": "7wuJMvK639",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "84pDoCD4lH",
+    "family_id": "84pDoCD4lH",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "8K36RkrI7N",
+    "family_id": "8K36RkrI7N",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "8muemqlnG3",
+    "family_id": "8muemqlnG3",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "8oCrlOaYcc",
+    "family_id": "8oCrlOaYcc",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "8sCjS69c81",
+    "family_id": "8sCjS69c81",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "8w8d8j2FCy",
+    "family_id": "8w8d8j2FCy",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "8yEoTBceap",
+    "family_id": "8yEoTBceap",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "90Db4RUBc7",
+    "family_id": "90Db4RUBc7",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "98ASXp6oPg",
+    "family_id": "98ASXp6oPg",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "9HK2rHNAhd",
+    "family_id": "9HK2rHNAhd",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "9I6UOIfbwf",
+    "family_id": "9I6UOIfbwf",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "9JtG4nN7ql",
+    "family_id": "9JtG4nN7ql",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "AFVofardeb",
+    "family_id": "AFVofardeb",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "AJM52ygi6Y",
+    "family_id": "AJM52ygi6Y",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "AMegoEnlpS",
+    "family_id": "AMegoEnlpS",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "AOlm45AUVS",
+    "family_id": "AOlm45AUVS",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "APy5Vdn8Yl",
+    "family_id": "APy5Vdn8Yl",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "AQqOC3FKPO",
+    "family_id": "AQqOC3FKPO",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ARStrjBg3v",
+    "family_id": "ARStrjBg3v",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "AZTdO6JJKt",
+    "family_id": "AZTdO6JJKt",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "AmEgWDhmTr",
+    "family_id": "AmEgWDhmTr",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Axc3ZD1Nds",
+    "family_id": "Axc3ZD1Nds",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "B2N0nCVC91",
+    "family_id": "B2N0nCVC91",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "BMqBvRPDhX",
+    "family_id": "BMqBvRPDhX",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "BSBZCa6N3E",
+    "family_id": "BSBZCa6N3E",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "BWS5gVjgeY",
+    "family_id": "BWS5gVjgeY",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "BZwXMqu4zG",
+    "family_id": "BZwXMqu4zG",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "BaMkS6E2Du",
+    "family_id": "BaMkS6E2Du",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "BkJrXT3e5T",
+    "family_id": "BkJrXT3e5T",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "BpyHIrpUOL",
+    "family_id": "BpyHIrpUOL",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "CIs9x2ZRgh",
+    "family_id": "CIs9x2ZRgh",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "CMMpcs9prj",
+    "family_id": "CMMpcs9prj",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Co9tdrslVG",
+    "family_id": "Co9tdrslVG",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "CrOHzVtWmH",
+    "family_id": "CrOHzVtWmH",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "D5v491uCzm",
+    "family_id": "D5v491uCzm",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "DEOV74Idsg",
+    "family_id": "DEOV74Idsg",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "DI4gW8viB6",
+    "family_id": "DI4gW8viB6",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "DLBlR0rea5",
+    "family_id": "DLBlR0rea5",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Dc6dgTq2UZ",
+    "family_id": "Dc6dgTq2UZ",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "DeVm3YUnpj",
+    "family_id": "DeVm3YUnpj",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "DlZ97cVwr0",
+    "family_id": "DlZ97cVwr0",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "DsIOUoZkVk",
+    "family_id": "DsIOUoZkVk",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "E5ulvtj86q",
+    "family_id": "E5ulvtj86q",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ERce2rgMQC",
+    "family_id": "ERce2rgMQC",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "EUSkm2sVJ6",
+    "family_id": "EUSkm2sVJ6",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "EiYr9ArUFl",
+    "family_id": "EiYr9ArUFl",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Em6GkQfLKM",
+    "family_id": "Em6GkQfLKM",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Es4RPNDtmq",
+    "family_id": "Es4RPNDtmq",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "EzjsoomYEb",
+    "family_id": "EzjsoomYEb",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "F9iHSa1Iz5",
+    "family_id": "F9iHSa1Iz5",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "FD9sPyS8ve",
+    "family_id": "FD9sPyS8ve",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "FM21yYBhuE",
+    "family_id": "FM21yYBhuE",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "FfIognyBee",
+    "family_id": "FfIognyBee",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "FhLOZF8Tsm",
+    "family_id": "FhLOZF8Tsm",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Fx4fFBjn6j",
+    "family_id": "Fx4fFBjn6j",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "G1n50BMqzm",
+    "family_id": "G1n50BMqzm",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "G84F1h2IiD",
+    "family_id": "G84F1h2IiD",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "G9xhvGPtte",
+    "family_id": "G9xhvGPtte",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "GFgn2LprFR",
+    "family_id": "GFgn2LprFR",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "GZYCCQacwH",
+    "family_id": "GZYCCQacwH",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Gi5aWK8tOx",
+    "family_id": "Gi5aWK8tOx",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "GtpubstM1D",
+    "family_id": "GtpubstM1D",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "HMrcv7Q4Ub",
+    "family_id": "HMrcv7Q4Ub",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "HNJJEWfo0Z",
+    "family_id": "HNJJEWfo0Z",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "HSi4VetQLj",
+    "family_id": "HSi4VetQLj",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "HVJBFYJrN2",
+    "family_id": "HVJBFYJrN2",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "HYWdlCPtao",
+    "family_id": "HYWdlCPtao",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "HcY3fbVDqa",
+    "family_id": "HcY3fbVDqa",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Hlm0cga0sv",
+    "family_id": "Hlm0cga0sv",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "I4iZmsV4HM",
+    "family_id": "I4iZmsV4HM",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "IA3wm5vwUl",
+    "family_id": "IA3wm5vwUl",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "IUmj2dw5se",
+    "family_id": "IUmj2dw5se",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "IZjBfdVRB0",
+    "family_id": "IZjBfdVRB0",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Iyrtb9EJBp",
+    "family_id": "Iyrtb9EJBp",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "J6qrIjTzoM",
+    "family_id": "J6qrIjTzoM",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "KD5nJUgeW4",
+    "family_id": "KD5nJUgeW4",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "KHTkRhq2aB",
+    "family_id": "KHTkRhq2aB",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "KlalQu2423",
+    "family_id": "KlalQu2423",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Ku1tUKnAnC",
+    "family_id": "Ku1tUKnAnC",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "LM4PYXBId5",
+    "family_id": "LM4PYXBId5",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "LO4MEPoqrG",
+    "family_id": "LO4MEPoqrG",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "LYawG8YkPa",
+    "family_id": "LYawG8YkPa",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Lbx9zdURxe",
+    "family_id": "Lbx9zdURxe",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "M2g647Femt",
+    "family_id": "M2g647Femt",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "M5t0WvjfCg",
+    "family_id": "M5t0WvjfCg",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "MKpiaqh7R0",
+    "family_id": "MKpiaqh7R0",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "MQXrTMonT1",
+    "family_id": "MQXrTMonT1",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "MhD9rLeU31",
+    "family_id": "MhD9rLeU31",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "MjhTb4gwFP",
+    "family_id": "MjhTb4gwFP",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "N4rYbQowE3",
+    "family_id": "N4rYbQowE3",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "NcKUcd4EkA",
+    "family_id": "NcKUcd4EkA",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Nh1w3ZnDaH",
+    "family_id": "Nh1w3ZnDaH",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Nx8lVqyKeZ",
+    "family_id": "Nx8lVqyKeZ",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "O2CG9B2k9Q",
+    "family_id": "O2CG9B2k9Q",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "O7wTfBLSFn",
+    "family_id": "O7wTfBLSFn",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "OX4Tk43uwv",
+    "family_id": "OX4Tk43uwv",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "OjP6LUrw1O",
+    "family_id": "OjP6LUrw1O",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "OspqtLVUN5",
+    "family_id": "OspqtLVUN5",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Oz9FTPINRe",
+    "family_id": "Oz9FTPINRe",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "P7f55HQtV8",
+    "family_id": "P7f55HQtV8",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "PGNdDfsI6C",
+    "family_id": "PGNdDfsI6C",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "PLYqJVV7dm",
+    "family_id": "PLYqJVV7dm",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "PgVo0t9rC2",
+    "family_id": "PgVo0t9rC2",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "QFaj7InstQ",
+    "family_id": "QFaj7InstQ",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Qny1ufReka",
+    "family_id": "Qny1ufReka",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "RAC3ng3TSN",
+    "family_id": "RAC3ng3TSN",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "RDVrlWAb7K",
+    "family_id": "RDVrlWAb7K",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "RHISYSlLHf",
+    "family_id": "RHISYSlLHf",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Rc8z5wLzBF",
+    "family_id": "Rc8z5wLzBF",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "RoN6M3i7gJ",
+    "family_id": "RoN6M3i7gJ",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Rwj3i0xJiU",
+    "family_id": "Rwj3i0xJiU",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "SEjdainnpB",
+    "family_id": "SEjdainnpB",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "SQnitDuow6",
+    "family_id": "SQnitDuow6",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ST6i7VMyYn",
+    "family_id": "ST6i7VMyYn",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "SThJXvucjQ",
+    "family_id": "SThJXvucjQ",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "SUEXRbzq9l",
+    "family_id": "SUEXRbzq9l",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "SXtl7NRyE5",
+    "family_id": "SXtl7NRyE5",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "SgymXhOEA5",
+    "family_id": "SgymXhOEA5",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "SjMtxqdQ73",
+    "family_id": "SjMtxqdQ73",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Svt3SGy0yd",
+    "family_id": "Svt3SGy0yd",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "SvydqVoHrp",
+    "family_id": "SvydqVoHrp",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "T8PzwgYgmn",
+    "family_id": "T8PzwgYgmn",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "TEkoMEjf7E",
+    "family_id": "TEkoMEjf7E",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "TdqaZbQvdi",
+    "family_id": "TdqaZbQvdi",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ThhQyIruEs",
+    "family_id": "ThhQyIruEs",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Tn6lrFbiP4",
+    "family_id": "Tn6lrFbiP4",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "TwMLUpPg8G",
+    "family_id": "TwMLUpPg8G",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "U1DjXQeJRx",
+    "family_id": "U1DjXQeJRx",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "U2FQXhGvip",
+    "family_id": "U2FQXhGvip",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "UFBabPTgr2",
+    "family_id": "UFBabPTgr2",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "UHPnqSTBPO",
+    "family_id": "UHPnqSTBPO",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "UapxTvxB3N",
+    "family_id": "UapxTvxB3N",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Usk4KzBxLW",
+    "family_id": "Usk4KzBxLW",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "UstOpZCESc",
+    "family_id": "UstOpZCESc",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "UtFoFyPYQo",
+    "family_id": "UtFoFyPYQo",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "UvpuGrd6ey",
+    "family_id": "UvpuGrd6ey",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "V71ITh2w40",
+    "family_id": "V71ITh2w40",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "VNckp7JEHn",
+    "family_id": "VNckp7JEHn",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "VaowElpVzd",
+    "family_id": "VaowElpVzd",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Vf5ZUalFk8",
+    "family_id": "Vf5ZUalFk8",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "VoayJihXra",
+    "family_id": "VoayJihXra",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "VxIetsMu3G",
+    "family_id": "VxIetsMu3G",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "VxvnV6slP0",
+    "family_id": "VxvnV6slP0",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Vz0CWFMPUe",
+    "family_id": "Vz0CWFMPUe",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "W49UjcpGxx",
+    "family_id": "W49UjcpGxx",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "WG7GzGx3G9",
+    "family_id": "WG7GzGx3G9",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "WQwy1rW60F",
+    "family_id": "WQwy1rW60F",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "WVBzN1HIFS",
+    "family_id": "WVBzN1HIFS",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Wl5HGuFYVp",
+    "family_id": "Wl5HGuFYVp",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "WpXq5n8yLb",
+    "family_id": "WpXq5n8yLb",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "XCP0MOMLPo",
+    "family_id": "XCP0MOMLPo",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "XsgHl54yO7",
+    "family_id": "XsgHl54yO7",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "XvA1Mn9OFy",
+    "family_id": "XvA1Mn9OFy",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Y2RW9EVwhT",
+    "family_id": "Y2RW9EVwhT",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Y71rktd4oT",
+    "family_id": "Y71rktd4oT",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "YOpa6dTrpt",
+    "family_id": "YOpa6dTrpt",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "YSA0QeYnDd",
+    "family_id": "YSA0QeYnDd",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "YVsiB41ifI",
+    "family_id": "YVsiB41ifI",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "YhfrKB3Ah7",
+    "family_id": "YhfrKB3Ah7",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "YkmbJSHjj7",
+    "family_id": "YkmbJSHjj7",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "YuHQTo6G9S",
+    "family_id": "YuHQTo6G9S",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ZLtWAhkWJm",
+    "family_id": "ZLtWAhkWJm",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ZcBhd1F7PA",
+    "family_id": "ZcBhd1F7PA",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Zes7Wyif8G",
+    "family_id": "Zes7Wyif8G",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ZhXJNUEOr9",
+    "family_id": "ZhXJNUEOr9",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Zs8Z3sgnAA",
+    "family_id": "Zs8Z3sgnAA",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "aIMi2lOKIn",
+    "family_id": "aIMi2lOKIn",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "aQj9Ifxrl6",
+    "family_id": "aQj9Ifxrl6",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "aSy2nYwiZ2",
+    "family_id": "aSy2nYwiZ2",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "anN4a8h4od",
+    "family_id": "anN4a8h4od",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "b3CzCCCILJ",
+    "family_id": "b3CzCCCILJ",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "b9VSMQZl0j",
+    "family_id": "b9VSMQZl0j",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "bBUhlynfRX",
+    "family_id": "bBUhlynfRX",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "bSSFERgkFn",
+    "family_id": "bSSFERgkFn",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "bT2iAIYFAg",
+    "family_id": "bT2iAIYFAg",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "bhOysNJvWm",
+    "family_id": "bhOysNJvWm",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "cCRlEvjrx4",
+    "family_id": "cCRlEvjrx4",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "cCcaJzPAnb",
+    "family_id": "cCcaJzPAnb",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "cSHBZ4U9eO",
+    "family_id": "cSHBZ4U9eO",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "cWEfRkYj46",
+    "family_id": "cWEfRkYj46",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "cWGCkd7mCp",
+    "family_id": "cWGCkd7mCp",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "cbFqqtJGtA",
+    "family_id": "cbFqqtJGtA",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "cho9iE9POr",
+    "family_id": "cho9iE9POr",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "dNunnVB4W6",
+    "family_id": "dNunnVB4W6",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "dUiMNQHYXG",
+    "family_id": "dUiMNQHYXG",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "e2ONKX6qzJ",
+    "family_id": "e2ONKX6qzJ",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "e5jGTEiJMT",
+    "family_id": "e5jGTEiJMT",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "eGqQyTAbXC",
+    "family_id": "eGqQyTAbXC",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "eHfq8Q3LeD",
+    "family_id": "eHfq8Q3LeD",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "eVsSjNRuAp",
+    "family_id": "eVsSjNRuAp",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "elTJBP7Fbv",
+    "family_id": "elTJBP7Fbv",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "eq8jOD0tgl",
+    "family_id": "eq8jOD0tgl",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "fYOl9leH72",
+    "family_id": "fYOl9leH72",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "frsg32u0rO",
+    "family_id": "frsg32u0rO",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "fvyuKLTC3s",
+    "family_id": "fvyuKLTC3s",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "gW4bdLwypB",
+    "family_id": "gW4bdLwypB",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ga1sPJen12",
+    "family_id": "ga1sPJen12",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "gye2U9uNXx",
+    "family_id": "gye2U9uNXx",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "h3wbI8Uk1Z",
+    "family_id": "h3wbI8Uk1Z",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "hBGavkf61a",
+    "family_id": "hBGavkf61a",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "hJDTuVQcQp",
+    "family_id": "hJDTuVQcQp",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "hQ2TUZmse1",
+    "family_id": "hQ2TUZmse1",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "hRwxZmcvW9",
+    "family_id": "hRwxZmcvW9",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "hUD9ugK2OH",
+    "family_id": "hUD9ugK2OH",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "i7k2sXSW1b",
+    "family_id": "i7k2sXSW1b",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "iGV6Sg5bI0",
+    "family_id": "iGV6Sg5bI0",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "iMJpmcYucq",
+    "family_id": "iMJpmcYucq",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "iVxxgZlXh6",
+    "family_id": "iVxxgZlXh6",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "iv6Sw43IMl",
+    "family_id": "iv6Sw43IMl",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "j1OucVFZMJ",
+    "family_id": "j1OucVFZMJ",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "j3U6CJLhqw",
+    "family_id": "j3U6CJLhqw",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "j6GIg0peoS",
+    "family_id": "j6GIg0peoS",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "jl9lHkQrrI",
+    "family_id": "jl9lHkQrrI",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "jw7P4MHLWw",
+    "family_id": "jw7P4MHLWw",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "k2uUeLCrQq",
+    "family_id": "k2uUeLCrQq",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "kwCHcaeHrf",
+    "family_id": "kwCHcaeHrf",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "kymuzakf7V",
+    "family_id": "kymuzakf7V",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "l30moNjSY9",
+    "family_id": "l30moNjSY9",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "lXE5lB6ppV",
+    "family_id": "lXE5lB6ppV",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "llSiIJosDj",
+    "family_id": "llSiIJosDj",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "lsvGqR6OTf",
+    "family_id": "lsvGqR6OTf",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "mNkPAY3kvk",
+    "family_id": "mNkPAY3kvk",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "mUMvr33FTu",
+    "family_id": "mUMvr33FTu",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "myYKk4Qz3l",
+    "family_id": "myYKk4Qz3l",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "nKVYQOgD0q",
+    "family_id": "nKVYQOgD0q",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "nWT6LxbuGi",
+    "family_id": "nWT6LxbuGi",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "nXTpz8pTHK",
+    "family_id": "nXTpz8pTHK",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "omM5m7mRy5",
+    "family_id": "omM5m7mRy5",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "p1TBYyqy8v",
+    "family_id": "p1TBYyqy8v",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "pPK6sNbFWV",
+    "family_id": "pPK6sNbFWV",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "pTqsapWIPo",
+    "family_id": "pTqsapWIPo",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ppcVng610J",
+    "family_id": "ppcVng610J",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "pqxSDbX8XT",
+    "family_id": "pqxSDbX8XT",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "puTxuiK2qO",
+    "family_id": "puTxuiK2qO",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "pw0fKwi0Pj",
+    "family_id": "pw0fKwi0Pj",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "pzasy8KRWK",
+    "family_id": "pzasy8KRWK",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "q9T51gF0fr",
+    "family_id": "q9T51gF0fr",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "qi5dkmEE91",
+    "family_id": "qi5dkmEE91",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "qiluFujVc8",
+    "family_id": "qiluFujVc8",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "qkzPr74cMx",
+    "family_id": "qkzPr74cMx",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "qvwcK4Uz8z",
+    "family_id": "qvwcK4Uz8z",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "r8t6OsLP2s",
+    "family_id": "r8t6OsLP2s",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "rLySPkyl3S",
+    "family_id": "rLySPkyl3S",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "rMOhA1JNPo",
+    "family_id": "rMOhA1JNPo",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "rN7Ewo2lV4",
+    "family_id": "rN7Ewo2lV4",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "rO5BVBwgiv",
+    "family_id": "rO5BVBwgiv",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "roNSXZpUDN",
+    "family_id": "roNSXZpUDN",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "rrn6XXB3u0",
+    "family_id": "rrn6XXB3u0",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "s20W12XTF8",
+    "family_id": "s20W12XTF8",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "sMWkTWh2JF",
+    "family_id": "sMWkTWh2JF",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "sRdByVBvZq",
+    "family_id": "sRdByVBvZq",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "sVNfWhtaJC",
+    "family_id": "sVNfWhtaJC",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "sb7qHFYwBc",
+    "family_id": "sb7qHFYwBc",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "scozdyKzET",
+    "family_id": "scozdyKzET",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "swvURjrt8z",
+    "family_id": "swvURjrt8z",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "t73rC2GJQJ",
+    "family_id": "t73rC2GJQJ",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "tBom4xOW1H",
+    "family_id": "tBom4xOW1H",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "tIBAOcAvn4",
+    "family_id": "tIBAOcAvn4",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "teE4pl9ftK",
+    "family_id": "teE4pl9ftK",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "todLTYB1I7",
+    "family_id": "todLTYB1I7",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "tp1QiTH2aa",
+    "family_id": "tp1QiTH2aa",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ttq44QjKda",
+    "family_id": "ttq44QjKda",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "twEvvkQqPS",
+    "family_id": "twEvvkQqPS",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "uDjuCpQH5N",
+    "family_id": "uDjuCpQH5N",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "uPwe2w78Wx",
+    "family_id": "uPwe2w78Wx",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "uXmRmaF5g0",
+    "family_id": "uXmRmaF5g0",
+    "venue": "ICLR",
+    "year": 2025,
+    "split": "test",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  }
+]

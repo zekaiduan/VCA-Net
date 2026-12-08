@@ -1,0 +1,73 @@
+[
+  {
+    "constraint_id": "c1",
+    "type": "Topic",
+    "description": "Papers must be from all areas of machine learning.",
+    "source_section": "N/A",
+    "checkability": "semantic",
+    "frequency": 3,
+    "vote_ratio": 1.0,
+    "expected_value": "N/A",
+    "requirement_level": "mandatory",
+    "conditions": "N/A",
+    "exceptions": "N/A",
+    "source": [
+      {
+        "kind": "quote",
+        "paragraph_id": "p00003",
+        "section": "N/A",
+        "paragraph": 3,
+        "page": "N/A",
+        "quote": "We invite submissions to the 11th International Conference on Learning Representations, and welcome paper submissions from all areas of machine learning.",
+        "identifier": "N/A",
+        "metadata_key": "N/A",
+        "checked_paragraph_ids": null,
+        "verified": true
+      }
+    ]
+  },
+  {
+    "constraint_id": "c2",
+    "type": "Format",
+    "description": "The main text of the submission has a strict upper limit of 9 pages.",
+    "source_section": "Paper length",
+    "checkability": "machine-checkable",
+    "frequency": 2,
+    "vote_ratio": 0.667,
+    "expected_value": {
+      "operator": "<=",
+      "value": 9,
+      "unit": "pages",
+      "scope": "body"
+    },
+    "requirement_level": "mandatory",
+    "conditions": "N/A",
+    "exceptions": "N/A",
+    "source": [
+      {
+        "kind": "quote",
+        "paragraph_id": "p00037",
+        "section": "Paper length",
+        "paragraph": 37,
+        "page": "N/A",
+        "quote": "There will be a strict upper limit of 9 pages for the main text of the submission, with unlimited additional pages for citations.",
+        "identifier": "N/A",
+        "metadata_key": "N/A",
+        "checked_paragraph_ids": null,
+        "verified": true
+      },
+      {
+        "kind": "quote",
+        "paragraph_id": "p00037",
+        "section": "Paper length",
+        "paragraph": 37,
+        "page": "N/A",
+        "quote": "There will be a strict upper limit of 9 pages for the main text of the submission, with unlimited additional pages for citations. This page limit applies to both the initial and final camera ready version.",
+        "identifier": "N/A",
+        "metadata_key": "N/A",
+        "checked_paragraph_ids": null,
+        "verified": true
+      }
+    ]
+  }
+]

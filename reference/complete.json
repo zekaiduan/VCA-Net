@@ -1,0 +1,27 @@
+{
+  "files": {
+    "protocol.json": "ca9acb74eb839101e4c51076c69b69b25e6f038b211b0d4c3dd751dc889b94ec",
+    "status.json": "77ae98100f0c981f3698b2c7c6257eaeca4d1fa6a02b41e3c5136c5437355bee",
+    "train.representations.pt": "fd1b79db6bc6ddb10bf9f4b40d7b9c6883a02d862d626f42fdec06bc8a6ebf8c",
+    "train.cache_inventory.json": "513a9762a8758144aea2c47c742b5e18a9b2e4c9f37bbd46aed28d643f4c547d",
+    "validation.representations.pt": "6e7086221ce1a6affa362084422192b2188d3ec2b2fc7bc7ff73cfa83ac1824a",
+    "validation.cache_inventory.json": "b32416d5d2cc9e5de5717f6ab50cb81f199c56b6a457f45767f17dbfbc33bb65",
+    "gated.pt": "ea4c231c7ffa6d301f4772922076b5a5a0ab97848710a4117a0b31723809d6c5",
+    "gated.history.json": "9588c70ae278f1750e021de0f079cde4ca0ed74cfac6191d9bcb5390c4cd10fb",
+    "gated.validation.predictions.json": "4c0874955ae1ddb762ec9aee0e7a05fb3fe43d356869a780f2c91dced02cfafa",
+    "normalized.pt": "f10636b3781ca652a350db4baaed3d4f700e5cb1324369d0ca0925af228a3305",
+    "normalized.history.json": "da6f69c3dba06501749cef49b095611dd9618953f947a6572da141c4d5193b8a",
+    "normalized.validation.predictions.json": "5f4e0f260cfe921b852dda70ccdfeeee1a154baa79a0fa592459f8fbb1ab80ba",
+    "residual.pt": "b896c978d68e1b5b54849f3f3497c42b649e50c9449ad53ad7a9dc6797092f20",
+    "residual.history.json": "646ed41689dca2224f8b1c06c1c60e94d40f49df6ffe1d884784e79c9de82e97",
+    "residual.validation.predictions.json": "dfefb49e915654a38dc90b365650efe3b5963b80df68fac615b52cd662647f60",
+    "frozen_selection.json": "c4557d528ef9d9d3753727ac01289e22471c35bc0f63d0ed07733c9904cb1140",
+    "test.representations.pt": "9a8faf0f511a06c0fff308762375dedc484333ca6206ffa1c083db78a6f96185",
+    "test.cache_inventory.json": "81eecda8a8f99c99e28f271e172f83eb2bcf3c5304479206825bee1256f8c9b6",
+    "parent.test.predictions.json": "37affe10a3570967f2ccdb4b747cdaa6465144eaa315464e846fc79a5acf7abb",
+    "gated.test.predictions.json": "6bb775579d9de61d0f01858fc0cb5e12223cd0d06f1bbf0258b7039c3a537e57",
+    "normalized.test.predictions.json": "4728dd860e37a868457459bf789643110edc3676b3d32598156124d5b534efe6",
+    "residual.test.predictions.json": "e6a0f5fa7b50954555c1b0e66516c451bfad25609490506a92454ce8bdf77473",
+    "summary.json": "160276c366eaa0b3fd75b40a2570d7a0109663b6715f71b2ea8e4268fca12c39"
+  }
+}

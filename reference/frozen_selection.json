@@ -1,0 +1,122 @@
+{
+  "selected": "residual",
+  "target_met": true,
+  "variants": {
+    "gated": {
+      "validation": {
+        "classification": {
+          "n": 100,
+          "precision": 0.7307692307692307,
+          "recall": 0.5,
+          "f1": 0.59375,
+          "accuracy": 0.74
+        },
+        "ranking": {
+          "n": 94,
+          "auc_roc": 0.7782082324455206,
+          "auc_pr": 0.7075333695203917,
+          "average_precision": 0.712538592754215
+        },
+        "confusion": {
+          "tp": 19,
+          "fp": 7,
+          "fn": 19,
+          "tn": 55
+        }
+      },
+      "calibration": {
+        "threshold": 0.6353703737258911,
+        "precision": 0.7307692307692307,
+        "recall": 0.5,
+        "predicted_accept": 26,
+        "tp": 19,
+        "meets_target": true,
+        "split": "validation",
+        "target": 0.7,
+        "min_accept": 15,
+        "fallback": null
+      },
+      "selected_epoch": 0,
+      "validation_bce": 0.8652801513671875
+    },
+    "normalized": {
+      "validation": {
+        "classification": {
+          "n": 100,
+          "precision": 0.7037037037037037,
+          "recall": 0.5,
+          "f1": 0.5846153846153846,
+          "accuracy": 0.73
+        },
+        "ranking": {
+          "n": 94,
+          "auc_roc": 0.7825665859564164,
+          "auc_pr": 0.729992058344469,
+          "average_precision": 0.7338593862814544
+        },
+        "confusion": {
+          "tp": 19,
+          "fp": 8,
+          "fn": 19,
+          "tn": 54
+        }
+      },
+      "calibration": {
+        "threshold": 0.7695136666297913,
+        "precision": 0.7037037037037037,
+        "recall": 0.5,
+        "predicted_accept": 27,
+        "tp": 19,
+        "meets_target": true,
+        "split": "validation",
+        "target": 0.7,
+        "min_accept": 15,
+        "fallback": null
+      },
+      "selected_epoch": 30,
+      "validation_bce": 1.3712745904922485
+    },
+    "residual": {
+      "validation": {
+        "classification": {
+          "n": 100,
+          "precision": 0.7307692307692307,
+          "recall": 0.5,
+          "f1": 0.59375,
+          "accuracy": 0.74
+        },
+        "ranking": {
+          "n": 94,
+          "auc_roc": 0.7288135593220338,
+          "auc_pr": 0.6892521245036783,
+          "average_precision": 0.693354992346121
+        },
+        "confusion": {
+          "tp": 19,
+          "fp": 7,
+          "fn": 19,
+          "tn": 55
+        }
+      },
+      "calibration": {
+        "threshold": 0.6776889562606812,
+        "precision": 0.7307692307692307,
+        "recall": 0.5,
+        "predicted_accept": 26,
+        "tp": 19,
+        "meets_target": true,
+        "split": "validation",
+        "target": 0.7,
+        "min_accept": 15,
+        "fallback": null
+      },
+      "selected_epoch": 3,
+      "validation_bce": 0.7564146518707275
+    }
+  },
+  "checkpoint_sha256": {
+    "gated": "ea4c231c7ffa6d301f4772922076b5a5a0ab97848710a4117a0b31723809d6c5",
+    "normalized": "f10636b3781ca652a350db4baaed3d4f700e5cb1324369d0ca0925af228a3305",
+    "residual": "b896c978d68e1b5b54849f3f3497c42b649e50c9449ad53ad7a9dc6797092f20"
+  }
+}

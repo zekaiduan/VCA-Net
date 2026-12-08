@@ -1,0 +1,2992 @@
+[
+  {
+    "paper_id": "-94tJCOo7OM",
+    "family_id": "-94tJCOo7OM",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "-Y34L45JR6z",
+    "family_id": "-Y34L45JR6z",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "0H6DFoZZXZ",
+    "family_id": "0H6DFoZZXZ",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "0IaTFNJner",
+    "family_id": "0IaTFNJner",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "0PH-P_FIqGD",
+    "family_id": "0PH-P_FIqGD",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "0eTTKOOOQkV",
+    "family_id": "0eTTKOOOQkV",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "0z_cXcu1N6o",
+    "family_id": "0z_cXcu1N6o",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "1JPfHljXL4",
+    "family_id": "1JPfHljXL4",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "1yll8U12GT",
+    "family_id": "1yll8U12GT",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "2EO8eQ2vySB",
+    "family_id": "2EO8eQ2vySB",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "2XBBumBGeP",
+    "family_id": "2XBBumBGeP",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "39cPKijBed",
+    "family_id": "39cPKijBed",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "3JjJezzVkT",
+    "family_id": "3JjJezzVkT",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "3S62EPkO7k-",
+    "family_id": "3S62EPkO7k-",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "3bq3jsvcQ1",
+    "family_id": "3bq3jsvcQ1",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "3urtgEaXCA9",
+    "family_id": "3urtgEaXCA9",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "3zvB14IF6D",
+    "family_id": "3zvB14IF6D",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "47C06k5D2cn",
+    "family_id": "47C06k5D2cn",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "4PJUBT9f2Ol",
+    "family_id": "4PJUBT9f2Ol",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "4orJ47he7WV",
+    "family_id": "4orJ47he7WV",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "53gU1BASrd",
+    "family_id": "53gU1BASrd",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "5HCnKDeTws",
+    "family_id": "5HCnKDeTws",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "5KF3Q79t8B",
+    "family_id": "5KF3Q79t8B",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "5rX7M4wa2R_",
+    "family_id": "5rX7M4wa2R_",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "5rrYpa2vts",
+    "family_id": "5rrYpa2vts",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "5vXDQ65dzH",
+    "family_id": "5vXDQ65dzH",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "6lUEy1J5R7p",
+    "family_id": "6lUEy1J5R7p",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "6yaLHYv5L91",
+    "family_id": "6yaLHYv5L91",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "78xgBm6ckZr",
+    "family_id": "78xgBm6ckZr",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "7AiPfnM73h",
+    "family_id": "7AiPfnM73h",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "87XbxDnPqj",
+    "family_id": "87XbxDnPqj",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "8Oun8ZUVe8N",
+    "family_id": "8Oun8ZUVe8N",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "8RExG-EKC22",
+    "family_id": "8RExG-EKC22",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "8SPSIfR2e0",
+    "family_id": "8SPSIfR2e0",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "8e5xTOIQpj7",
+    "family_id": "8e5xTOIQpj7",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "8re-nA0wDxW",
+    "family_id": "8re-nA0wDxW",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "8vT0f6x1BY",
+    "family_id": "8vT0f6x1BY",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "8xuFD1yCoH",
+    "family_id": "8xuFD1yCoH",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "9RQh6MOOaD",
+    "family_id": "9RQh6MOOaD",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "9hp9PIFDhsK",
+    "family_id": "9hp9PIFDhsK",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "A3sgyt4HWp",
+    "family_id": "A3sgyt4HWp",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "AeTl9sbF-VT",
+    "family_id": "AeTl9sbF-VT",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "B4nhr6OJWI",
+    "family_id": "B4nhr6OJWI",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "BSUoWl5yfv",
+    "family_id": "BSUoWl5yfv",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "BT4N_v7CLrk",
+    "family_id": "BT4N_v7CLrk",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "BTKAeLqLMw",
+    "family_id": "BTKAeLqLMw",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "CK5Hfb5hBG",
+    "family_id": "CK5Hfb5hBG",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "CX2RgsS29V",
+    "family_id": "CX2RgsS29V",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "CanomFZssu",
+    "family_id": "CanomFZssu",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ChHx5ORqF0",
+    "family_id": "ChHx5ORqF0",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Cu5wJa5LGO",
+    "family_id": "Cu5wJa5LGO",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "D1Sawu2y1QG",
+    "family_id": "D1Sawu2y1QG",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Dm4qrBuFKH",
+    "family_id": "Dm4qrBuFKH",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Dvs-a3aymPe",
+    "family_id": "Dvs-a3aymPe",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "E08kaoSiQl0",
+    "family_id": "E08kaoSiQl0",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "EAkjVCtRO2",
+    "family_id": "EAkjVCtRO2",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "EBUoTvVtMM",
+    "family_id": "EBUoTvVtMM",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "EFTpmFg9cb",
+    "family_id": "EFTpmFg9cb",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "EHi_B2stiNs",
+    "family_id": "EHi_B2stiNs",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ELmZduELxm",
+    "family_id": "ELmZduELxm",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "EWTFMkTdkT",
+    "family_id": "EWTFMkTdkT",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "EanCFCwAjM",
+    "family_id": "EanCFCwAjM",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "EmQSOi1X2f",
+    "family_id": "EmQSOi1X2f",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "F7f4BYnDAIc",
+    "family_id": "F7f4BYnDAIc",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "FE6WxgrOWP",
+    "family_id": "FE6WxgrOWP",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "FZAKltxF4y2",
+    "family_id": "FZAKltxF4y2",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "FlH6VB5sJN",
+    "family_id": "FlH6VB5sJN",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "FlvtjAB0gl",
+    "family_id": "FlvtjAB0gl",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "HM2E7fnw2U",
+    "family_id": "HM2E7fnw2U",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "HaHCoGcpV9",
+    "family_id": "HaHCoGcpV9",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ICwdNpmu2d",
+    "family_id": "ICwdNpmu2d",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "IcbC9F9xJ7",
+    "family_id": "IcbC9F9xJ7",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "JDuEddUsSb",
+    "family_id": "JDuEddUsSb",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Jbdc0vTOcol",
+    "family_id": "Jbdc0vTOcol",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "JpRExTbl1-",
+    "family_id": "JpRExTbl1-",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "JtKGkz9fAe",
+    "family_id": "JtKGkz9fAe",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Jw5ivmKS2C",
+    "family_id": "Jw5ivmKS2C",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "JzFLBOFMZ2",
+    "family_id": "JzFLBOFMZ2",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "KsUh8MMFKQ",
+    "family_id": "KsUh8MMFKQ",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "L1FeTLOwzr",
+    "family_id": "L1FeTLOwzr",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "LoJ6oXzc_P3",
+    "family_id": "LoJ6oXzc_P3",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Lu5gGqhFTw",
+    "family_id": "Lu5gGqhFTw",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "N4k3klHNzQj",
+    "family_id": "N4k3klHNzQj",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "NIouO0C0ex",
+    "family_id": "NIouO0C0ex",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "NPrsUQgMjKK",
+    "family_id": "NPrsUQgMjKK",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "NkJOhtNKX91",
+    "family_id": "NkJOhtNKX91",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "OIe3kpwl40D",
+    "family_id": "OIe3kpwl40D",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "OTbRTIY4YS",
+    "family_id": "OTbRTIY4YS",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Od39h4XQ3Y",
+    "family_id": "Od39h4XQ3Y",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "PJVUWpPnZC",
+    "family_id": "PJVUWpPnZC",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "PJVZCd4Dn2w",
+    "family_id": "PJVZCd4Dn2w",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "PN0SuVRMxa",
+    "family_id": "PN0SuVRMxa",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Ph5cJSfD2XN",
+    "family_id": "Ph5cJSfD2XN",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Q9R10ZKd8z",
+    "family_id": "Q9R10ZKd8z",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "QN_VgTeOYGl",
+    "family_id": "QN_VgTeOYGl",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "QWQM0ZwZdRS",
+    "family_id": "QWQM0ZwZdRS",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "REKRLIXtQG",
+    "family_id": "REKRLIXtQG",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "RFLZFxoLnE",
+    "family_id": "RFLZFxoLnE",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "RIuevDSK5V",
+    "family_id": "RIuevDSK5V",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "SFyOjfEOJO",
+    "family_id": "SFyOjfEOJO",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "SXMTK2eltf",
+    "family_id": "SXMTK2eltf",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "SYPx4NukeB",
+    "family_id": "SYPx4NukeB",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "TDUMUFa5zz",
+    "family_id": "TDUMUFa5zz",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "TDf-XFAwc79",
+    "family_id": "TDf-XFAwc79",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "TJNCnkDRkY",
+    "family_id": "TJNCnkDRkY",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "TdBaDGCpjly",
+    "family_id": "TdBaDGCpjly",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "TgSRPRz8cI",
+    "family_id": "TgSRPRz8cI",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "TwCGI3rVddj",
+    "family_id": "TwCGI3rVddj",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "U9NHClvopO",
+    "family_id": "U9NHClvopO",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "UEdS2lIgfY",
+    "family_id": "UEdS2lIgfY",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Unb5CVPtae",
+    "family_id": "Unb5CVPtae",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "VAmVEghgoC",
+    "family_id": "VAmVEghgoC",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "VO-HUrkHSY",
+    "family_id": "VO-HUrkHSY",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "W668diqwp4l",
+    "family_id": "W668diqwp4l",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "WIzzXCVYiH",
+    "family_id": "WIzzXCVYiH",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "WP0zFLrO01",
+    "family_id": "WP0zFLrO01",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "WWYHBZ1wWzp",
+    "family_id": "WWYHBZ1wWzp",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "WoByU5W5te0",
+    "family_id": "WoByU5W5te0",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "X2gjYmy77l",
+    "family_id": "X2gjYmy77l",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "X7gqOBG8ow",
+    "family_id": "X7gqOBG8ow",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "XGXPeOXbiT-",
+    "family_id": "XGXPeOXbiT-",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "XKjz6mR3iqe",
+    "family_id": "XKjz6mR3iqe",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "XlkN11Xj6J",
+    "family_id": "XlkN11Xj6J",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "XrunSYwoLr",
+    "family_id": "XrunSYwoLr",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Z8RPghUs3W",
+    "family_id": "Z8RPghUs3W",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ZljQYfl8SJ",
+    "family_id": "ZljQYfl8SJ",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ZrEbzL9eQ3W",
+    "family_id": "ZrEbzL9eQ3W",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ZvyQTNt2qp",
+    "family_id": "ZvyQTNt2qp",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "_Mic8V96Voy",
+    "family_id": "_Mic8V96Voy",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "_apb5VI2_0o",
+    "family_id": "_apb5VI2_0o",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "aAhgJ1fQ4V",
+    "family_id": "aAhgJ1fQ4V",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "aM7US5jKCd",
+    "family_id": "aM7US5jKCd",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "am22IukDiKf",
+    "family_id": "am22IukDiKf",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "avNxfA4IXj",
+    "family_id": "avNxfA4IXj",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "bEDTZxwJjT",
+    "family_id": "bEDTZxwJjT",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "bjCAHZLoKy",
+    "family_id": "bjCAHZLoKy",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "bjyf5FyQ0a",
+    "family_id": "bjyf5FyQ0a",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "bkNx3O0sND",
+    "family_id": "bkNx3O0sND",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "boNyg20-JDm",
+    "family_id": "boNyg20-JDm",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "bobFZ6WxUd",
+    "family_id": "bobFZ6WxUd",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "bsZULlDGXe",
+    "family_id": "bsZULlDGXe",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "cUX2psP06OL",
+    "family_id": "cUX2psP06OL",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "cVea4KQ4xm",
+    "family_id": "cVea4KQ4xm",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "cnsHSSLnHVV",
+    "family_id": "cnsHSSLnHVV",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "d8mr8lKIZ3n",
+    "family_id": "d8mr8lKIZ3n",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "dhYUMMy0_Eg",
+    "family_id": "dhYUMMy0_Eg",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "dqnNW2omZL6",
+    "family_id": "dqnNW2omZL6",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "dsd04MYKax",
+    "family_id": "dsd04MYKax",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "enUArz7TeR",
+    "family_id": "enUArz7TeR",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "fCbTxKYJovs",
+    "family_id": "fCbTxKYJovs",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "fJNnerz6iH",
+    "family_id": "fJNnerz6iH",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "fJY2iCssvIs",
+    "family_id": "fJY2iCssvIs",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "fQxLgR9gx7",
+    "family_id": "fQxLgR9gx7",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "frwz3TheDeH",
+    "family_id": "frwz3TheDeH",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ghyeMoj1gK",
+    "family_id": "ghyeMoj1gK",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "gkfUvn0fLU",
+    "family_id": "gkfUvn0fLU",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "hgehGq2bDv",
+    "family_id": "hgehGq2bDv",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "i8bdPSmOwk",
+    "family_id": "i8bdPSmOwk",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "iQIQT88prm",
+    "family_id": "iQIQT88prm",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "iSAgvYhZzg",
+    "family_id": "iSAgvYhZzg",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ip0ENxmhIja",
+    "family_id": "ip0ENxmhIja",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "itKMOWSP6K",
+    "family_id": "itKMOWSP6K",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "jCHRWpXk1pD",
+    "family_id": "jCHRWpXk1pD",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "jHc8dCx6DDr",
+    "family_id": "jHc8dCx6DDr",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "jNt9ql72mBg",
+    "family_id": "jNt9ql72mBg",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "jUNSBetmAo",
+    "family_id": "jUNSBetmAo",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "k9t8dQ30kU",
+    "family_id": "k9t8dQ30kU",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "kIZ3S3tel6",
+    "family_id": "kIZ3S3tel6",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "l5rEkR8OgU",
+    "family_id": "l5rEkR8OgU",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "lBdE9r5XZV",
+    "family_id": "lBdE9r5XZV",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "lJYAkDVnRU",
+    "family_id": "lJYAkDVnRU",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "lid14UkLPd4",
+    "family_id": "lid14UkLPd4",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "mFDU0fP3EQH",
+    "family_id": "mFDU0fP3EQH",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "mzo7N2XkJ2",
+    "family_id": "mzo7N2XkJ2",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "n-UHRIdPju",
+    "family_id": "n-UHRIdPju",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "n_SwMH9o-oT",
+    "family_id": "n_SwMH9o-oT",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "nrDRBhNHiB",
+    "family_id": "nrDRBhNHiB",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "nsNyDvNQTc",
+    "family_id": "nsNyDvNQTc",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "odI2OpMFq-D",
+    "family_id": "odI2OpMFq-D",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "odY3PkI5VB",
+    "family_id": "odY3PkI5VB",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ozX92bu8VA",
+    "family_id": "ozX92bu8VA",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "p6qlG1zXs9v",
+    "family_id": "p6qlG1zXs9v",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "p8hMBcPtvju",
+    "family_id": "p8hMBcPtvju",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "pNnXjO3q82",
+    "family_id": "pNnXjO3q82",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "p_jIy5QFB7",
+    "family_id": "p_jIy5QFB7",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "pkgVPeL9gpX",
+    "family_id": "pkgVPeL9gpX",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "pvgEL1yS3Ql",
+    "family_id": "pvgEL1yS3Ql",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "qhAx0fU9YE",
+    "family_id": "qhAx0fU9YE",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "qqcIHdvjyJr",
+    "family_id": "qqcIHdvjyJr",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "rEQ8OiBxbZ",
+    "family_id": "rEQ8OiBxbZ",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "rL7xsg1aRn",
+    "family_id": "rL7xsg1aRn",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "rWHMe2O5VW",
+    "family_id": "rWHMe2O5VW",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "row6cEJ2aBT",
+    "family_id": "row6cEJ2aBT",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "sAOtKKHh1i",
+    "family_id": "sAOtKKHh1i",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "sKHqgFOaFXI",
+    "family_id": "sKHqgFOaFXI",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "sP1tCl2QBk",
+    "family_id": "sP1tCl2QBk",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 1,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "tVrRejrC-RZ",
+    "family_id": "tVrRejrC-RZ",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "tc2UP4qhplB",
+    "family_id": "tc2UP4qhplB",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "tth2qXY7RU",
+    "family_id": "tth2qXY7RU",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "train",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "-hWhz9xfrB9",
+    "family_id": "-hWhz9xfrB9",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "1J-ZTr7aypY",
+    "family_id": "1J-ZTr7aypY",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "1z9VTrxCgf",
+    "family_id": "1z9VTrxCgf",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "2iu9NhxX23",
+    "family_id": "2iu9NhxX23",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "32w-1DCZuVS",
+    "family_id": "32w-1DCZuVS",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "39cMBLyo_ia",
+    "family_id": "39cMBLyo_ia",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "3Z1gxuAQrA",
+    "family_id": "3Z1gxuAQrA",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "3dnrKbeVatv",
+    "family_id": "3dnrKbeVatv",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "40Mw2GJnlZ",
+    "family_id": "40Mw2GJnlZ",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "47DzlkyH3dM",
+    "family_id": "47DzlkyH3dM",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "4C8ChYvMYBn",
+    "family_id": "4C8ChYvMYBn",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "4FBUihxz5nm",
+    "family_id": "4FBUihxz5nm",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "4VgBjsOC8k",
+    "family_id": "4VgBjsOC8k",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "5Z1rblK1Be5",
+    "family_id": "5Z1rblK1Be5",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "6Z8rZlKpNT",
+    "family_id": "6Z8rZlKpNT",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "79tJB1eTmb",
+    "family_id": "79tJB1eTmb",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "7ERQPyR2eb",
+    "family_id": "7ERQPyR2eb",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "7em7Jl0qMm",
+    "family_id": "7em7Jl0qMm",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "7zv_wSgP-LN",
+    "family_id": "7zv_wSgP-LN",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "84fOBZlOiV",
+    "family_id": "84fOBZlOiV",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "8T7m27VC3S",
+    "family_id": "8T7m27VC3S",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "9pA3oXBwYh7",
+    "family_id": "9pA3oXBwYh7",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "AlkANue4lm",
+    "family_id": "AlkANue4lm",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "AsOLzq1S-p",
+    "family_id": "AsOLzq1S-p",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "BCocsAF7MY",
+    "family_id": "BCocsAF7MY",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "C0q9oBc3n4",
+    "family_id": "C0q9oBc3n4",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "C3msSjudA7",
+    "family_id": "C3msSjudA7",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "CW6KmU5wPh",
+    "family_id": "CW6KmU5wPh",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Cx1xYn6vVm2",
+    "family_id": "Cx1xYn6vVm2",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "D0zeqL7Vnz",
+    "family_id": "D0zeqL7Vnz",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "D2eOVqPX9g",
+    "family_id": "D2eOVqPX9g",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "DBMttEEoLbw",
+    "family_id": "DBMttEEoLbw",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "EODzbQ2Gy4",
+    "family_id": "EODzbQ2Gy4",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "EaB7Ue1X9p",
+    "family_id": "EaB7Ue1X9p",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ElC6LYO4MfD",
+    "family_id": "ElC6LYO4MfD",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "GUMLIArCIwB",
+    "family_id": "GUMLIArCIwB",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "HJFVrpCaGE",
+    "family_id": "HJFVrpCaGE",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "HVVDVaegjaW",
+    "family_id": "HVVDVaegjaW",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Hq16Jk2bVlp",
+    "family_id": "Hq16Jk2bVlp",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "HwcEuhLtCJr",
+    "family_id": "HwcEuhLtCJr",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "IAWIgFT71j",
+    "family_id": "IAWIgFT71j",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ISfY3YMXxU",
+    "family_id": "ISfY3YMXxU",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "JDd46WodYf",
+    "family_id": "JDd46WodYf",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "JfcLYCqOkQ",
+    "family_id": "JfcLYCqOkQ",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "KBo7Z5aTV0",
+    "family_id": "KBo7Z5aTV0",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "KksPo0zXId",
+    "family_id": "KksPo0zXId",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "LWEqTLCHrw",
+    "family_id": "LWEqTLCHrw",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "OK6LV2q50l",
+    "family_id": "OK6LV2q50l",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "PcxQgtHGj2",
+    "family_id": "PcxQgtHGj2",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "PzBGIu-llo7",
+    "family_id": "PzBGIu-llo7",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Q8ibi56aM6",
+    "family_id": "Q8ibi56aM6",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Qmw9ne6SOQ",
+    "family_id": "Qmw9ne6SOQ",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "RzOm9oOSzm",
+    "family_id": "RzOm9oOSzm",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "SJjvXfape5U",
+    "family_id": "SJjvXfape5U",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "SbR9mpTuBn",
+    "family_id": "SbR9mpTuBn",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "TC9r8gsaoh",
+    "family_id": "TC9r8gsaoh",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "TMnxVoWdX_M",
+    "family_id": "TMnxVoWdX_M",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Tuh4nZVb0g",
+    "family_id": "Tuh4nZVb0g",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "V8YwPdoSlr",
+    "family_id": "V8YwPdoSlr",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "VTYg5ykEGS",
+    "family_id": "VTYg5ykEGS",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "WDX-0gwK7C",
+    "family_id": "WDX-0gwK7C",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "WEQS3oUPs3",
+    "family_id": "WEQS3oUPs3",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "WgbcOQMNXB",
+    "family_id": "WgbcOQMNXB",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "XdSYtriYfI",
+    "family_id": "XdSYtriYfI",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "XrgjF5-M3xi",
+    "family_id": "XrgjF5-M3xi",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Xz13DtbOVW",
+    "family_id": "Xz13DtbOVW",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "YXn76HMetm",
+    "family_id": "YXn76HMetm",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "YcW8i9VCf5",
+    "family_id": "YcW8i9VCf5",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ZBMpG7fWwOP",
+    "family_id": "ZBMpG7fWwOP",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "Zihqr7qqpg",
+    "family_id": "Zihqr7qqpg",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "_eTZBs-yedr",
+    "family_id": "_eTZBs-yedr",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "_lnFErG3F1z",
+    "family_id": "_lnFErG3F1z",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "_wSHsgrVali",
+    "family_id": "_wSHsgrVali",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "b0JxQC7JLWh",
+    "family_id": "b0JxQC7JLWh",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "cC0VNCNCqpK",
+    "family_id": "cC0VNCNCqpK",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "d1zLRzhalF",
+    "family_id": "d1zLRzhalF",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "d94x0gWTUX",
+    "family_id": "d94x0gWTUX",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "jhPvuc7kxB",
+    "family_id": "jhPvuc7kxB",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "jsQPjIaNNh",
+    "family_id": "jsQPjIaNNh",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "k09v6oRxQPq",
+    "family_id": "k09v6oRxQPq",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "k7jhe7gr7C",
+    "family_id": "k7jhe7gr7C",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "kxebDHZ7b7",
+    "family_id": "kxebDHZ7b7",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "m3xVPaZp6Z",
+    "family_id": "m3xVPaZp6Z",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "m7aPLHwsLr",
+    "family_id": "m7aPLHwsLr",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "n7lFF_zE8nm",
+    "family_id": "n7lFF_zE8nm",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "nHkMm0ywWm",
+    "family_id": "nHkMm0ywWm",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "nXmU89Rfmgg",
+    "family_id": "nXmU89Rfmgg",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ncQCD9M8SwT",
+    "family_id": "ncQCD9M8SwT",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ofzeypWosV",
+    "family_id": "ofzeypWosV",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "otoggKnn0A",
+    "family_id": "otoggKnn0A",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "ouNI9pkf9g",
+    "family_id": "ouNI9pkf9g",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "p6wiThIOS5m",
+    "family_id": "p6wiThIOS5m",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "piIsx-G3Gux",
+    "family_id": "piIsx-G3Gux",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "qOV5REmPOM",
+    "family_id": "qOV5REmPOM",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "r0BrY4BiEXO",
+    "family_id": "r0BrY4BiEXO",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": true,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "r3-aLHxn2nB",
+    "family_id": "r3-aLHxn2nB",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "t8eO0CiZJV",
+    "family_id": "t8eO0CiZJV",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "uBKBoix9NXa",
+    "family_id": "uBKBoix9NXa",
+    "venue": "ICLR",
+    "year": 2023,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "uELjxVbrqG",
+    "family_id": "uELjxVbrqG",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 1,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  },
+  {
+    "paper_id": "uhR7aYuf0i",
+    "family_id": "uhR7aYuf0i",
+    "venue": "ICLR",
+    "year": 2024,
+    "split": "validation",
+    "label": 0,
+    "desk_rejected": false,
+    "hard_gate_enabled": true
+  }
+]
